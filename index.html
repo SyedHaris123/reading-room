@@ -276,6 +276,12 @@ html.landing-on .gticker { display: none; }
 .stats { display: flex; gap: 28px; font-family: var(--ui); }
 .stats div { border-left: 1px solid var(--rule); padding-left: 16px; }
 .stats b { display: block; font-family: var(--display); font-size: 2.3rem; font-weight: 600; line-height: 1; color: var(--crimson); font-variant-numeric: tabular-nums; }
+.stats.hl { display: block; }
+.hl div { border-left: 0; padding-left: 0; margin-bottom: 12px; }
+.hl span { display: block; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.hlsrc { font-family: var(--ui); font-size: .86rem; color: var(--ink2, var(--muted)); }
+.hlsrc span { display: inline; margin-right: 6px; }
+.hlhd ul { margin: 0; padding-left: 18px; font-family: var(--display); font-size: 1.02rem; line-height: 1.45; }
 .stats span { font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 
 /* frame */
@@ -598,7 +604,7 @@ a.fbmail { display: inline-block; margin-top: 8px; font: 600 .76rem var(--ui); c
     <div>
       <div class="kicker">Private study edition · updated daily</div>
       <h1>The Reading Room</h1>
-      <p>The ideas that carry consequence, drawn from several sources and read together. Each digest is in my own words, cites its pages, and ends with what it means from where we sit.</p>
+      <p>What matters for Punjab and Pakistan, chosen from credible sources and summarised in plain words, each with a link to read in full.</p>
       <div class="stats" id="stats" aria-label="Contents of the room"></div>
     </div>
     <div class="heroglobe" id="heroglobe" aria-hidden="true"></div>
@@ -1735,10 +1741,15 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
   }
 
   function renderStats() {
-    var ideas = 0, words = 0;
-    index.forEach(function (ix) { var d = all.editions[ix.id]; if (d) { ideas += d.ideas.length; words += d.words.length; } });
     var s = document.getElementById('stats'); s.textContent = '';
-    [[index.length, 'editions'], [ideas, 'ideas'], [words, 'words to own']].forEach(function (p) { s.appendChild(el('div', null, el('b', null, String(p[0])), el('span', null, p[1]))); });
+    var day = all.daily && all.daily.days && all.daily.days[0], items = (day && day.items) || [];
+    var seen = {}, srcs = [];
+    items.forEach(function (it) { var n = String(it.source || '').replace(/,\s*\d{1,2}\s+\w+\s*$/, '').trim(); if (n && !seen[n]) { seen[n] = 1; srcs.push(n); } });
+    if (!srcs.length) return;
+    var head = items.filter(function (it) { return it.kind === 'News'; }).slice(0, 3);
+    s.className = 'hl';
+    s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Drawn from'), ' ' + srcs.slice(0, 8).join(' \u00B7 ')));
+    if (head.length) { var ul = el('ul', null); head.forEach(function (it) { ul.appendChild(el('li', null, it.title)); }); s.appendChild(el('div', { class: 'hlhd' }, el('span', null, 'Today in brief'), ul)); }
   }
 
   var roleEl = document.getElementById('role');
