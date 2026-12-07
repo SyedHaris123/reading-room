@@ -283,6 +283,11 @@ html.landing-on .gticker { display: none; }
 @media (max-width: 640px) { .npic { float: none; width: 100%; height: 170px; margin: 0 0 10px; } }
 @media print { .npic { display: none; } }
 .lsrcb { display: block; font-family: var(--ui); font-style: normal; font-size: .82rem; font-weight: 400; letter-spacing: .04em; line-height: 1.6; max-width: 360px; color: rgba(255,255,255,.72); margin-bottom: 6px; }
+.scopebar { display: inline-flex; gap: 0; margin: 0 0 18px; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; font-family: var(--ui); }
+.scopebar button { appearance: none; border: 0; background: transparent; color: var(--muted); font: 500 .82rem var(--ui); letter-spacing: .03em; padding: 8px 18px; cursor: pointer; }
+.scopebar button + button { border-left: 1px solid var(--rule); }
+.scopebar button[aria-pressed="true"] { background: var(--crimson); color: #fff; }
+@media print { .scopebar { display: none; } }
 .stats.hl { display: block; }
 .hl div { border-left: 0; padding-left: 0; margin-bottom: 12px; }
 .hl span { display: block; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
@@ -1129,19 +1134,33 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     return w;
   }
 
+  var newsScope = store.get('rr:scope', 'all');
+  function isLocal(it) { return (it.tags || []).indexOf('Pakistan') !== -1; }
+  function scopeBar() {
+    var w = el('div', { class: 'scopebar', role: 'group', 'aria-label': 'Choose which news to show' });
+    [['all', 'All news'], ['local', 'Pakistan'], ['intl', 'International']].forEach(function (o) {
+      var b = el('button', { type: 'button', 'aria-pressed': newsScope === o[0] ? 'true' : 'false' }, o[1]);
+      b.addEventListener('click', function () { newsScope = o[0]; store.set('rr:scope', o[0]); show(currentRoute()); });
+      w.appendChild(b);
+    });
+    return w;
+  }
+
   function renderDaily() {
     var d = all.daily, frag = document.createDocumentFragment();
     frag.appendChild(roleBanner());
     frag.appendChild(el('div', { class: 'viewhead rise' }, el('div', { class: 'label' }, 'Today'),
       el('h2', null, 'The daily briefing'),
       el('p', { class: 'sources' }, 'Updated ' + d.updated + '. Each item is a short original summary; the outlet is named so you can find the full report.' + (role !== 'all' ? ' Items bearing on your work as ' + ROLES[role].name.toLowerCase() + ' come first.' : ''))));
+    frag.appendChild(scopeBar());
     if (role !== 'all') {
       var pool = []; d.days.forEach(function (dy) { dy.items.forEach(function (it) { pool.push(it); }); });
       var t3 = rankFor(pool);
       if (t3.length) { var box = el('div', { class: 'top3 rise' }, el('h3', null, 'Your three: ' + ROLES[role].name), el('p', { class: 'sub' }, 'The items that matter most to your work today, and why.')); var o = el('ol'); t3.forEach(function (it) { o.appendChild(el('li', null, el('b', null, it.title), el('span', null, it.lens[role]))); }); box.appendChild(o); frag.appendChild(box); }
     }
     d.days.forEach(function (day) {
-      var items = day.items.slice();
+      var items = day.items.filter(function (it) { return newsScope === 'all' || (newsScope === 'local') === isLocal(it); });
+      if (!items.length) return;
       if (role !== 'all') items.sort(function (a, b) { return (fits(b.tags) ? 1 : 0) - (fits(a.tags) ? 1 : 0); });
       var sec = el('section', { class: 'daycard', id: 'd-' + day.date, 'data-spy': '1' }, el('h3', null, day.label));
       items.forEach(function (it) {
