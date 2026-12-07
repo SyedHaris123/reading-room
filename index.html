@@ -1123,7 +1123,9 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     var img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.className = 'npic-img';
     img.onerror = function () { if (w.parentNode) w.parentNode.removeChild(w); };
     img.src = it.image; w.appendChild(img);
-    w.appendChild(el('span', { class: 'npic-cr' }, 'Photo: ' + String(it.source || '').split(/[,;]/)[0]));
+    var H = { 'tribune.com.pk': 'Express Tribune', 'dawn.com': 'Dawn', 'nation.com.pk': 'The Nation', 'aljazeera.com': 'Al Jazeera', 'tribune.com.pk/': 'Express Tribune' }, host = ''; try { host = new URL(it.image).hostname.replace(/^(www|i)\./, ''); } catch (e) {}
+    var cred = H[host] || H[host.split('.').slice(-3).join('.')] || H[host.split('.').slice(-2).join('.')] || String(it.source || '').split(/[,;]/)[0].replace(/\s+and\s+.*/, '');
+    w.appendChild(el('span', { class: 'npic-cr' }, 'Photo: ' + cred));
     return w;
   }
 
