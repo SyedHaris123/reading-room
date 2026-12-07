@@ -281,7 +281,7 @@ html.landing-on .gticker { display: none; }
 .npic.real svg { display: none; }
 .npic-cr { position: absolute; right: 8px; bottom: 6px; font: 10px/1 var(--ui); color: #fff; background: rgba(0,0,0,.55); padding: 3px 6px; border-radius: 3px; letter-spacing: .03em; }
 @media print { .npic { display: none; } }
-.lsrcb { font-size: 1.05rem !important; font-weight: 500 !important; line-height: 1.5; max-width: 420px; }
+.lsrcb { display: block; font-family: var(--ui); font-style: normal; font-size: .82rem; font-weight: 400; letter-spacing: .04em; line-height: 1.6; max-width: 360px; color: rgba(255,255,255,.72); margin-bottom: 6px; }
 .stats.hl { display: block; }
 .hl div { border-left: 0; padding-left: 0; margin-bottom: 12px; }
 .hl span { display: block; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
@@ -1782,15 +1782,23 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     });
   }
 
+  function srcNames(items) {
+    var seen = {}, out = [];
+    (items || []).forEach(function (it) {
+      var n = String(it.source || ''), m = n.match(/full story:\s*([^,;\u00B7]+)/i);
+      n = (m ? m[1] : n.split(/[,;]/)[0]).replace(/\s+live blog$/i, '').replace(/^the\s+/i, function (x) { return x; }).trim();
+      if (!n || n.length > 22 || seen[n]) return; seen[n] = 1; out.push(n);
+    });
+    return out;
+  }
   function renderStats() {
     var s = document.getElementById('stats'); s.textContent = '';
     var day = all.daily && all.daily.days && all.daily.days[0], items = (day && day.items) || [];
-    var seen = {}, srcs = [];
-    items.forEach(function (it) { var n = String(it.source || '').split(',')[0].replace(/\s+live blog$/i, '').trim(); if (n && !seen[n]) { seen[n] = 1; srcs.push(n); } });
+    var srcs = srcNames(items);
     if (!srcs.length) return;
     var head = items.filter(function (it) { return it.kind !== 'Opinion' && it.kind !== 'Editorial'; }).slice(0, 3);
     s.className = 'hl';
-    s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Drawn from'), ' ' + srcs.slice(0, 8).join(' \u00B7 ')));
+    s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Drawn from'), ' ' + srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')));
     if (head.length) { var ul = el('ul', null); head.forEach(function (it) { ul.appendChild(el('li', null, it.title)); }); s.appendChild(el('div', { class: 'hlhd' }, el('span', null, 'Today in brief'), ul)); }
   }
 
@@ -1819,10 +1827,9 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
   function fillLanding() {
     var st = document.getElementById('lstats'); st.textContent = '';
     var today = all.daily && all.daily.days && all.daily.days[0] ? all.daily.days[0].items.length : 0;
-    var seen = {}, srcs = [];
-    ((all.daily && all.daily.days && all.daily.days[0] && all.daily.days[0].items) || []).forEach(function (it) { var n = String(it.source || '').split(',')[0].replace(/\s+live blog$/i, '').trim(); if (n && !seen[n]) { seen[n] = 1; srcs.push(n); } });
+    var srcs = srcNames(all.daily && all.daily.days && all.daily.days[0] && all.daily.days[0].items);
     if (today) { var b = el('b', null, '0'); st.appendChild(el('div', null, b, el('span', null, 'in today\u2019s briefing'))); countUp(b, today); }
-    if (srcs.length) st.appendChild(el('div', { class: 'lsrc' }, el('b', { class: 'lsrcb' }, srcs.slice(0, 6).join(' \u00B7 ')), el('span', null, 'sources, each linked in full')));
+    if (srcs.length) st.appendChild(el('div', { class: 'lsrc' }, el('em', { class: 'lsrcb' }, srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')), el('span', null, 'sources, each linked')));
     var chips = document.getElementById('lchips'); chips.textContent = ''; var cdel = 0;
     Object.keys(ROLES).forEach(function (k) {
       var b = el('button', { type: 'button', class: k === 'all' ? 'all' : '', 'aria-pressed': role === k ? 'true' : 'false', 'aria-label': k === 'all' ? 'Everyone' : ROLES[k].name });
