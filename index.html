@@ -276,10 +276,11 @@ html.landing-on .gticker { display: none; }
 .stats { display: flex; gap: 28px; font-family: var(--ui); }
 .stats div { border-left: 1px solid var(--rule); padding-left: 16px; }
 .stats b { display: block; font-family: var(--display); font-size: 2.3rem; font-weight: 600; line-height: 1; color: var(--crimson); font-variant-numeric: tabular-nums; }
-.npic { position: relative; width: 100%; height: 128px; border-radius: 6px; overflow: hidden; margin: 0 0 12px; background: #14120F; }
-.npic svg, .npic .npic-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.npic.real svg { display: none; }
-.npic-cr { position: absolute; right: 8px; bottom: 6px; font: 10px/1 var(--ui); color: #fff; background: rgba(0,0,0,.55); padding: 3px 6px; border-radius: 3px; letter-spacing: .03em; }
+.npic { float: right; position: relative; width: 230px; height: 140px; margin: 2px 0 10px 22px; border-radius: 6px; overflow: hidden; background: #e7dfd0; display: block; }
+.npic .npic-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.npic-cr { position: absolute; left: 0; right: 0; bottom: 0; font: 10px/1.2 var(--ui); color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.65)); padding: 14px 8px 5px; letter-spacing: .03em; }
+.newsitem::after { content: ''; display: block; clear: both; }
+@media (max-width: 640px) { .npic { float: none; width: 100%; height: 170px; margin: 0 0 10px; } }
 @media print { .npic { display: none; } }
 .lsrcb { display: block; font-family: var(--ui); font-style: normal; font-size: .82rem; font-weight: 400; letter-spacing: .04em; line-height: 1.6; max-width: 360px; color: rgba(255,255,255,.72); margin-bottom: 6px; }
 .stats.hl { display: block; }
@@ -1116,39 +1117,14 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     return frag;
   }
 
-  /* ---------- news pictures ---------- */
-  var PIC = {
-    'Energy & climate': ['#7A4B12', '#E8A33D', 'M10 70 L40 40 L60 55 L95 15 L130 50 L160 30 L190 62'],
-    'Economy & finance': ['#0F3B2E', '#5FAE8A', 'M8 68 L38 52 L62 58 L92 32 L120 40 L152 14 L192 24'],
-    'Markets': ['#1D2F52', '#7FA6E8', 'M8 60 L30 36 L52 50 L76 20 L100 44 L128 28 L152 48 L192 16'],
-    'Geopolitics': ['#4A1F2A', '#D98B9A', 'M100 8 A44 44 0 1 0 100.1 8 M56 52 L144 52 M100 8 C80 30 80 74 100 96 M100 8 C120 30 120 74 100 96'],
-    'Governance & institutions': ['#33302A', '#CDBE9B', 'M30 70 L170 70 M40 70 L40 34 M70 70 L70 34 M100 70 L100 34 M130 70 L130 34 M160 70 L160 34 M26 34 L100 12 L174 34 Z'],
-    'Law & regulation': ['#2A2A4A', '#A9A6E8', 'M100 10 L100 70 M52 70 L148 70 M46 28 L154 28 M46 28 L30 52 L62 52 Z M154 28 L138 52 L170 52 Z'],
-    'Infrastructure': ['#2F3B33', '#9CC2A6', 'M8 66 L192 66 M30 66 L30 30 M30 30 L100 30 M100 30 L100 66 M60 30 L60 66 M130 66 L130 44 L170 44 L170 66'],
-    'Data & statistics': ['#173B4A', '#6CC3D9', 'M30 70 L30 46 M60 70 L60 30 M90 70 L90 52 M120 70 L120 20 M150 70 L150 38 M180 70 L180 58'],
-    'AI & technology': ['#2B2146', '#B79CF0', 'M30 20 L170 20 L170 66 L30 66 Z M60 40 L80 40 M100 40 L140 40 M60 54 L120 54'],
-    'Pakistan': ['#0E3B24', '#8FCB9F', 'M100 12 L112 40 L142 40 L118 58 L128 86 L100 68 L72 86 L82 58 L58 40 L88 40 Z'],
-    'South Asia & the region': ['#3A3322', '#D9C486', 'M40 20 L110 14 L160 40 L140 80 L90 86 L50 60 Z'],
-    'Demography & work': ['#40262A', '#E0A0A0', 'M60 66 A12 12 0 1 0 60.1 66 M100 66 A12 12 0 1 0 100.1 66 M140 66 A12 12 0 1 0 140.1 66 M44 86 L76 86 M84 86 L116 86 M124 86 L156 86']
-  };
-  function topicCard(it) {
-    var k = 'Pakistan'; (it.tags || []).some(function (t) { if (PIC[t] && t !== 'Pakistan') { k = t; return true; } return false; });
-    if (k === 'Pakistan' && !(it.tags || []).some(function (t) { return t === 'Pakistan'; })) k = (it.tags && PIC[it.tags[0]]) ? it.tags[0] : 'Pakistan';
-    var c = PIC[k], svg = svgEl('svg', { viewBox: '0 0 200 90', preserveAspectRatio: 'xMidYMid slice', class: 'npic-svg', 'aria-hidden': 'true' });
-    var g = svgEl('defs', {}), lg = svgEl('linearGradient', { id: 'ng' + k.length + c[0].slice(1), x1: '0', y1: '0', x2: '1', y2: '1' });
-    lg.appendChild(svgEl('stop', { offset: '0', 'stop-color': c[0] })); lg.appendChild(svgEl('stop', { offset: '1', 'stop-color': '#14120F' })); g.appendChild(lg); svg.appendChild(g);
-    svg.appendChild(svgEl('rect', { width: '200', height: '90', fill: 'url(#' + lg.getAttribute('id') + ')' }));
-    svg.appendChild(svgEl('path', { d: c[2], fill: 'none', stroke: c[1], 'stroke-width': '2.2', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: '.9' }));
-    return svg;
-  }
+  /* ---------- news pictures (outlet photos, credited; Pages edition only) ---------- */
   function newsPic(it) {
-    var w = el('div', { class: 'npic' }); w.appendChild(topicCard(it));
-    var okHost = /github\.io$/.test(location.hostname);
-    if (okHost && it.image && /^https:\/\//.test(it.image)) {
-      var img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.className = 'npic-img';
-      img.onload = function () { w.insertBefore(img, w.firstChild); w.classList.add('real'); var cr = el('span', { class: 'npic-cr' }, 'Photo: ' + String(it.source || '').split(',')[0]); w.appendChild(cr); };
-      img.src = it.image;
-    }
+    if (!(/github\.io$/.test(location.hostname) && it.image && /^https:\/\//.test(it.image))) return null;
+    var w = el('a', { class: 'npic', href: (it.url && /^https:\/\//.test(it.url)) ? it.url : it.image, target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Open the original article' });
+    var img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.className = 'npic-img';
+    img.onerror = function () { if (w.parentNode) w.parentNode.removeChild(w); };
+    img.src = it.image; w.appendChild(img);
+    w.appendChild(el('span', { class: 'npic-cr' }, 'Photo: ' + String(it.source || '').split(/[,;]/)[0]));
     return w;
   }
 
@@ -1798,7 +1774,7 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     if (!srcs.length) return;
     var head = items.filter(function (it) { return it.kind !== 'Opinion' && it.kind !== 'Editorial'; }).slice(0, 3);
     s.className = 'hl';
-    s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Drawn from'), ' ' + srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')));
+    s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Sources'), ' ' + srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')));
     if (head.length) { var ul = el('ul', null); head.forEach(function (it) { ul.appendChild(el('li', null, it.title)); }); s.appendChild(el('div', { class: 'hlhd' }, el('span', null, 'Today in brief'), ul)); }
   }
 
@@ -1829,7 +1805,7 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     var today = all.daily && all.daily.days && all.daily.days[0] ? all.daily.days[0].items.length : 0;
     var srcs = srcNames(all.daily && all.daily.days && all.daily.days[0] && all.daily.days[0].items);
     if (today) { var b = el('b', null, '0'); st.appendChild(el('div', null, b, el('span', null, 'in today\u2019s briefing'))); countUp(b, today); }
-    if (srcs.length) st.appendChild(el('div', { class: 'lsrc' }, el('em', { class: 'lsrcb' }, srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')), el('span', null, 'sources, each linked')));
+    if (srcs.length) { var b2 = el('b', null, '0'); st.appendChild(el('div', null, b2, el('span', null, 'sources'))); countUp(b2, srcs.length); }
     var chips = document.getElementById('lchips'); chips.textContent = ''; var cdel = 0;
     Object.keys(ROLES).forEach(function (k) {
       var b = el('button', { type: 'button', class: k === 'all' ? 'all' : '', 'aria-pressed': role === k ? 'true' : 'false', 'aria-label': k === 'all' ? 'Everyone' : ROLES[k].name });
