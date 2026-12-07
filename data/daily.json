@@ -1,0 +1,1647 @@
+{
+ "updated": "7 December 2026, 3:30 pm PKT",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "label": "Monday 7 December 2026",
+   "items": [
+    {"title":"Year in review: the Iran war and Hormuz closure pushed up fuel, inflation and public debt","kind":"Analysis","source":"TIME Year in Review 2026; full story: SCMP","url":"https://www.scmp.com/week-asia/economics/article/3345098/asia-faces-oil-shock-us-iran-war-chokes-strait-hormuz","summary":["TIME's year-end edition traces the year's largest economic shock to the US-Israeli strikes on Iran on 28 February and Iran's closure of the Strait of Hormuz, through which roughly a quarter of seaborne crude normally flows. It reports that US petrol rose from about $2.98 a gallon in February to $4.27 by October, that US inflation reached 3.7% in September against 3% when the previous administration left office, and that US national debt has passed $40 trillion with a deficit of about $2 trillion this year.","Why it matters: the same chain explains Pakistan's own fuel-price swings, from the April peaks to today's Rs313 petrol. The linked SCMP report covers the early-war oil shock for Asian importers. Note that TIME gives two slightly different late-year US petrol figures in different pages ($4.27 in October, $4.48 at end-September), so treat the level as above $4."],"tags":["Geopolitics","Energy & climate","Economy & finance","Markets"],"lens":{"govt":"Import-dependent economies absorb the Hormuz shock through fuel prices, subsidies and the exchange rate; contingency stocks matter.","fin":"Sustained oil above trend raises inflation and rate expectations globally, and with them external borrowing costs.","econ":"The pass-through from crude to consumer prices and public debt is the year's central macro lesson.","policy":"Energy-security planning and targeted relief are better tools than blanket price controls.","data":"Compare US inflation, petrol and debt series with Pakistan's fuel and CPI data on a common timeline."}},
+    {"title":"Year in review: Democrats take both houses of Congress, with Texas turning blue","kind":"Analysis","source":"TIME Year in Review 2026; full story: Brookings","url":"https://www.brookings.edu/articles/how-democrats-won-big-and-why-2028-remains-an-open-question/","summary":["TIME reports that Democrats won the House and the Senate in the November midterms, with the strongest House popular-vote margin since the 1970s. Texas elected a Democratic senator and governor for the first time in decades, helped by turnout of 51.6% against 45.9% in 2022. Democrats have promised to investigate the administration, undo tariffs, end the Iran war and lower living costs.","Why it matters: Brookings, in the linked analysis, says the result was driven more by discontented Republicans staying home than by switching voters, and says it says little about 2028. For Pakistan the practical question is whether US tariff and Gulf policy shifts after January."],"tags":["Geopolitics","Governance & institutions","Economy & finance"],"lens":{"govt":"A divided Washington changes the odds on tariffs, sanctions and Gulf policy that affect Pakistan's trade and energy.","fin":"Tariff rollbacks and fiscal fights in Congress feed directly into global rates and trade volumes.","policy":"Treat the midterms as a signal on direction, not a forecast of 2028."}},
+    {"title":"Year in review: the AI safety debate goes mainstream as firms sign a voluntary accord","kind":"Analysis","source":"TIME Year in Review 2026; full story: Fortune","url":"https://www.fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/","summary":["TIME dates the turn to 8 September, when researcher Jacob Coxon resigned from Anthropic warning that AI developers were racing towards self-improving systems. It reports that Anthropic's chief executive then argued for a slowdown, that the White House brokered a voluntary accord with six leading firms on 29 September, and that a Reuters/Ipsos poll found 73% of Americans worry firms are not doing enough. It also reports growing local opposition to data centres over water use and electricity bills, including New York's moratorium on new hyperscale sites.","Why it matters: the accord is voluntary, with outside auditors but no limits on development, so rules remain unsettled. The linked Fortune report covers the resignation itself."],"tags":["AI & technology","Law & regulation","Energy & climate"],"lens":{"govt":"Governments adopting AI should plan for rules that are still moving, and for data-centre demands on power and water.","legal":"A voluntary accord with external auditors is a soft-law model; watch for the Senate bills that would make duties binding.","eng":"Data-centre siting is now constrained by local water and electricity politics, not only by grid capacity.","policy":"Proportionate oversight and independent audit access are the points of widest agreement."}},
+    {"title":"Year in review: the Bundibugyo Ebola outbreak tests a weakened global health system","kind":"Analysis","source":"TIME Year in Review 2026; full story: WHO","url":"https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026","summary":["TIME reports that the outbreak, first confirmed in May and declared an international emergency on 17 May, has infected more than 9,500 people and killed more than 4,600 in Congo, with cases also in Uganda. It is caused by the rarer Bundibugyo strain, for which the vaccines and treatments built after 2014 do not work, and a tailored vaccine could still be months away.","Why it matters: TIME notes that US direct funding so far is about $270 million, against nearly $2 billion in 2014, and that the US is no longer a WHO member. The linked WHO page carries the official situation reports."],"tags":["Demography & work","Governance & institutions","Data & statistics"],"lens":{"govt":"Preparedness depends on surveillance and funding made before an outbreak, not after it.","fin":"Aid cuts shift outbreak costs onto affected states and onto trade and travel.","data":"Use WHO situation reports rather than press totals, since case counts are revised often.","policy":"A standing preparedness budget is cheaper than emergency response."}},
+    {"title":"IMF asks Pakistan for a roadmap on the new auto policy before its next tranche","kind":"News","source":"Express Tribune, 6 Dec","url":"https://tribune.com.pk/story/2644095/imf-seeks-auto-policy-roadmap","summary":["The IMF has asked how Pakistan will reach the policy's $6 billion vehicle-export target and protect revenue as taxes, notably on electric vehicles, are reduced. The prime minister has approved the policy and the government is seeking the Fund's consent, with about $1.2 billion in tranches expected this month.","Why it matters: the policy offers a fiscally neutral drawback of 5% of export value, plus 10% on incremental exports, and requires rising local content, reaching 40% for cars and SUVs by 2030-31. The Fund's sign-off is tied to the programme review."],"tags":["Pakistan","Economy & finance","Governance & institutions"],"lens":{"govt":"Industrial incentives now need IMF clearance, so each new support scheme must show revenue neutrality and measurable export results.","fin":"Duty cuts weigh on revenue while export incentives are meant to pay for themselves; the Fund wants a credible plan for both.","policy":"Local-content milestones with a customs-duty penalty are an enforceable design, but they depend on realistic export assumptions."}},
+    {"title":"Foreign investors put over $1bn into Pakistan's T-bills and bonds in July-November","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049325/domestic-bonds-attract-1bn-inflows-in-july-nov","summary":["State Bank data show foreign inflows into Treasury bills and Pakistan Investment Bonds reached $1.01bn in the first five months of FY27, of which $265m came in November. Gulf states dominate: the UAE placed about $416m in bonds and $110m in bills, and Bahrain about $264m across both. Separately, net foreign direct investment rose 22.4% to $935.7m in four months, led by finance and mining.","Why it matters: the inflows reflect a stable rupee and rising reserves, but portfolio money is easier to withdraw than direct investment, so it widens exposure to external shocks."],"tags":["Pakistan","Economy & finance","Markets"],"lens":{"fin":"Foreign demand for government paper supports financing and the rupee, though it is concentrated in a few Gulf investors.","econ":"Carry-driven inflows help reserves now but can reverse if regional tension or global rates, such as a Fed hike, shift sentiment.","data":"State Bank figures give a clear split between bills, bonds and direct investment by source country."}},
+    {"title":"Pakistan's exports to Europe fall 2.64% in July-October as India gains market access","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049394/pakistans-exports-to-europe-fall-264pc-yoy-in-first-four-months-of-fy27","summary":["Exports to Europe slipped to $3.10bn from $3.19bn a year earlier, cutting Europe's share of export receipts to 35.94% from 38.65%. Eastern Europe fell 13.11%, while the United Kingdom, the largest market, grew 7.17% to $810.7m.","Why it matters: the report ties the decline to Middle East conflict and the EU's preferential access for India, a rival textile exporter. That makes continued GSP+ status and market diversification central to export policy."],"tags":["Pakistan","Economy & finance","Data & statistics"],"lens":{"govt":"Trade diplomacy on GSP+ and the EU's access terms for India directly affects Pakistan's largest export region.","econ":"A falling share in a market that takes over a third of exports points to a competitiveness problem beyond short-term shocks.","data":"The regional split shows the weakness is concentrated in eastern Europe and Italy, while the UK and northern Europe grew."}},
+    {"title":"ADB to fund technical assistance for Pakistan's agrifood value chains","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049324/asian-development-bank-to-help-pakistan-build-agrifood-chains","summary":["The Asian Development Bank will help Pakistan prepare a pipeline of agrifood investments across Balochistan, Khyber Pakhtunkhwa, Punjab and Sindh, with approval expected in January 2027 and a $2m contribution from a Japan-funded facility. It sits within ADB's $10bn country partnership strategy for 2026-2030.","Why it matters: agriculture supplies 24% of GDP and 37.4% of jobs, while a cited study warns that warming of 0.5-2C by 2040 could cut yields by 8-10%. Value-chain investment is a route to exports and climate resilience."],"tags":["Pakistan","Economy & finance","Infrastructure"],"lens":{"govt":"A provincial investment pipeline with donor support offers a structured way to prepare bankable agriculture projects.","econ":"Raising value added in a sector with over a third of employment is central to growth and export diversification.","policy":"Donor technical assistance works best when projects are prepared early and aligned with provincial priorities."}},
+    {"title":"US Federal Reserve is expected to resume rate rises as inflation hits a three-year high","kind":"News","source":"Express Tribune, 6 Dec","url":"https://tribune.com.pk/story/2644197/us-federal-reserve-expected-to-raise-rates-as-inflation-bites","summary":["Markets expect the Federal Reserve to raise rates at its December meeting, most likely by 25 basis points. The Fed's preferred inflation gauge reached 3.8% in October, and the policy range stands at 3.75-4.00% after a September hike. Officials cite energy prices linked to the Iran war, tariffs and heavy AI investment.","Why it matters: higher US rates tighten global financing, strengthen the dollar and raise the cost of external borrowing for countries such as Pakistan."],"tags":["Economy & finance","Markets","Geopolitics"],"lens":{"fin":"Tighter US policy raises the cost of Eurobond issuance and could slow the foreign inflows into Pakistani government paper.","econ":"Oil-driven inflation abroad links the Gulf conflict to global interest rates and, in turn, to Pakistan's external position."}},
+    {"title":"Editorial: the Tehran ECO summit and the case for a US exit from the conflict","kind":"Editorial","source":"Dawn editorial, 7 Dec","url":"https://www.dawn.com/news/2049382/tehran-eco-summit","summary":["Dawn reads the Tehran summit as sending two signals: Prime Minister Shehbaz Sharif renewed Pakistan's offer to host US-Iran talks in Islamabad, and the high-level attendance showed Iran is not isolated. It says Iran appears open to dialogue and may revive the Islamabad understanding, while mixed signals from Washington, including threats of fresh strikes, hurt regional trade.","Why it matters: the paper argues that, Israel aside, regional states want no renewed fighting, that US pressure has not made Iran yield, and that Washington should negotiate an exit so Iran and its neighbours can agree on mutual non-aggression."],"tags":["Geopolitics","Pakistan"],"lens":{"govt":"The editorial positions Islamabad as a venue, which raises both leverage and exposure.","policy":"This is an editorial view, not a report of agreed terms."}},
+    {"title":"Opinion: Pakistan and the global order","kind":"Opinion","source":"Khurram Abbas, Dawn, 7 Dec","url":"https://www.dawn.com/news/2049387/pakistan-and-the-global-order","summary":["The column argues that the 19 November Shenzhen summit of the American, Chinese and Russian presidents marks a move from a unipolar world to a negotiated, multipolar one, which widens room for middle powers. It names three pillars of Pakistan's relevance: triangular ties with Beijing, Washington and Moscow; mediation between the US and Iran and between Saudi Arabia and Iran; and connectivity as a land bridge between western China, Central Asia and the Arabian Sea.","Why it matters: the author warns that Pakistan must keep its US alignment separate from its partnership with China, move from defence deals with Gulf states towards trade and new export markets, and stabilise its western border through counterterrorism."],"tags":["Geopolitics","Pakistan","Economy & finance"],"lens":{"govt":"A multipolar order rewards balanced diplomacy but penalises visible tilts.","fin":"Export markets, not only defence deals, are the author's test of Gulf ties.","policy":"Opinion piece; the pillars are the author's framing."}},
+    {"title":"Eisenkot announces an emergency government to end Netanyahu's rule; a confidence vote follows this week","kind":"News","source":"Al Jazeera, 7 Dec","url":"https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next","summary":["Al Jazeera reports that Eisenkot's Change bloc won 48 seats against Netanyahu's 53, that tentative deals cover four parties (Yashar, Yesh Atid, Yisrael Beiteinu and the Democrats), and that no cabinet posts have been announced. The vote must be held by next Sunday, and Netanyahu stays caretaker prime minister until a new government is approved.","Why it matters: Eisenkot supports the Gaza war and existing settlements and opposes Palestinian statehood, though he has vowed to act on settler violence. An analyst warns that a political vacuum could restart the war on Iran."],"tags":["Geopolitics","Governance & institutions"],"lens":{"govt":"A new Israeli government would be a new interlocutor for Gaza and Iran diplomacy, but policy continuity is likely.","legal":"Confidence-vote timing and caretaker powers are set by Israeli basic law.","policy":"Watch the ultra-Orthodox bloc; its military-service exemptions demand is the swing issue.","data":"Seat counts differ between live reports (46 or 47); use the final vote."}},
+    {"title":"Naqvi blames India's RAW for the Reko Diq attack and warns of another 9/11 from Afghan-based groups","kind":"News","source":"Dawn, 6-7 Dec","url":"https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp","summary":["Interior Minister Mohsin Naqvi and Balochistan Chief Minister Sarfraz Bugti told a press conference that the attack on the Reko Diq camp in Chagai was directed by India's intelligence agency, citing an intercepted conversation. Dawn reports that a vehicle carrying about 2,000 kg of explosives approached the camp, armed attackers then took hostages, and all seven attackers died during a day-long rescue operation. Reports put the dead at eight or nine, including three foreigners.","Why it matters: Naqvi said Pakistan will ask UN Security Council members to proscribe the BLA, and Defence Minister Khawaja Asif said the project will go ahead. The India allegation is the government's claim; New Delhi has denied backing separatists."],"tags":["Pakistan","Geopolitics","Economy & finance"],"lens":{"govt":"The state has chosen a diplomatic track (UN listing) alongside a vow to continue the project.","fin":"Investor confidence in Balochistan's mining pipeline depends on visible security guarantees.","legal":"A UN proscription bid needs evidence the Council members will accept.","policy":"Treat the attribution as a government assertion until evidence is made public."}},
+    {"title":"Petrol rises Rs2 to Rs313 a litre; diesel falls Re1 to Rs341","kind":"News","source":"Dawn, 4 Dec","url":"https://www.dawn.com/news/2049021/govt-increases-petrol-price-by-rs2-per-litre-reduces-diesel-price-by-re1","summary":["Ogra's notification sets the new prices through Monday 7 December. Both fuels remain below their 18 July levels (petrol Rs316.15, diesel Rs354.35). The government still collects Rs114 a litre in taxes on petrol and Rs100 on diesel, and a 30-day arrangement from 2 November has refineries absorb Rs15 billion of petroleum levy.","Why it matters: prices have been set almost daily since 17 July and track a market swinging with US-Iran hostilities. Dawn notes the April peaks of Rs458.41 for petrol and Rs520.35 for diesel, after the war began on 28 February."],"tags":["Economy & finance","Energy","Pakistan"],"lens":{"govt":"Daily pricing and the refinery levy arrangement are temporary tools that need an exit plan.","fin":"Fuel is a direct input into inflation expectations and transport costs.","econ":"A pass-through from world crude is now visible within days, not weeks.","data":"Compare against the 18 July and 3 April benchmarks, not last week alone."}},
+    {"title":"Iranian diesel smuggling persists as legal diesel sales fall","kind":"News","source":"Dawn, 7 Dec","url":"https://www.dawn.com/news/2049323/iranian-diesel-smuggling-continues-amid-sales-slump","summary":["Diesel sales in November fell 9% year on year and 11% month on month to 620,000 tonnes, and July-November sales are down 4% to 2.888 million tonnes. An oil executive told Dawn the smuggled volume is unknown but real; in Quetta it sells for about Rs260 a litre against Rs341 for legally marketed diesel.","Why it matters: the usual November harvest bump did not appear, which may mean transporters are shifting to cheaper smuggled fuel. Solar tube wells are also replacing some diesel use, and dealers want weekly rather than daily price changes with a Rs9.98 margin."],"tags":["Economy & finance","Energy","Pakistan"],"lens":{"govt":"A Rs81 price gap creates an enforcement and revenue problem on the western border.","fin":"Falling legal sales reduce petroleum levy collection.","econ":"Solar substitution is a structural, not cyclical, drag on diesel demand.","data":"Sales data understates consumption if smuggled volumes are unrecorded."}},
+    {"title":"Reuters background: who owns Reko Diq and why the attack lands on a project already slowed","kind":"News","source":"Reuters via CP24, 5-6 Dec","url":"https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/","summary":["Reuters reports that Barrick Mining owns 50% of Reko Diq, three Pakistani state-owned companies hold 25% together and the Balochistan government holds the remaining 25%. The deposit is one of the world's largest undeveloped copper-gold finds and is not yet producing, though Islamabad sees it as a major future source of export earnings.","Barrick had already slowed development and extended its review of the project to mid-2027, citing worsening security. Earlier this year at least nine people were killed when gunmen attacked another copper-gold project in Balochistan, operated by National Resources. India's foreign ministry did not immediately comment on the government's accusation; New Delhi denies backing separatists."],"tags":["Pakistan","Economy & finance","Infrastructure","Geopolitics"],"lens":{"govt":"The review to mid-2027 means this attack tests a project that was already under security scrutiny.","fin":"Ownership is split between the miner and Pakistani public entities, so delay costs fall on both sides.","legal":"Shareholder and security obligations among the three owner groups matter for any resumption.","policy":"Treat the project's security as a national-asset question, not only a provincial one."}},
+    {"title":"Prime minister vows no compromise on security and Balochistan's development after Reko Diq","kind":"News","source":"Express Tribune and The Nation, 7 Dec","url":"https://tribune.com.pk/story/2644218/pm-vows-no-compromise-on-security-balochistans-development-after-reko-diq-attack","summary":["Prime Minister Shehbaz Sharif praised the forces for rescuing the hostages and pledged to eliminate terrorism and protect Balochistan's development. The Nation reports that Nawaz Sharif joined the pledge to continue the fight against terrorism.","Why it matters: the political message pairs security with development, which is the pairing the editorials and columns are urging; the test is what funding and timelines follow."],"tags":["Pakistan","Governance & institutions"],"lens":{"govt":"Statements of resolve need a dated plan for security and development spending in Balochistan.","fin":"Investors will look for a concrete protection plan for strategic projects.","policy":"Link the security response to measurable local employment and service delivery."}},
+    {"title":"Dar and General Munir press Germany on a consistent approach to terrorism","kind":"News","source":"Express Tribune, 7 Dec","url":"https://tribune.com.pk/story/2644235/cdf-munir-urges-germany-to-support-action-against-terrorist-networks","summary":["After meeting his German counterpart Johann Wadephul, Deputy Prime Minister Ishaq Dar called for a consistent, non-discriminatory approach to terrorism. Field Marshal Asim Munir separately urged Germany to support action against terrorist networks.","Why it matters: the requests come in the shadow of the Reko Diq attack and Pakistan's plan to seek UN proscription of the BLA, and they pair security cooperation with the GSP+ trade ask."],"tags":["Pakistan","Geopolitics","Law & regulation"],"lens":{"govt":"Security and trade asks are being made in the same meetings; keep them coordinated.","legal":"A non-discriminatory approach in listings is the legal argument behind the BLA proscription request.","policy":"European support for listings depends on evidence it can examine."}},
+    {"title":"Nepra lets distribution companies collect Rs1.195 more per unit; a member dissents on a captive-power cost cut","kind":"News","source":"The Nation, 7 Dec","url":"https://www.nation.com.pk/07-Dec-2026/nepra-allows-discos-collect-additional-rs1-195-per-unit-consumers","summary":["The Nation reports that the power regulator has allowed distribution companies to collect an additional Rs1.195 per unit from consumers. In a separate report, a Nepra member dissented on a cost cut involving small and captive power plants and warned that it could raise circular debt.","The pages carry headlines without further detail, so the legal basis and the amounts affected are not stated in these reports."],"tags":["Pakistan","Energy & climate","Law & regulation"],"lens":{"govt":"Per-unit adjustments reach consumers directly; the legal basis for the Rs1.195 should be published.","fin":"A dissent warning about circular debt is a risk signal for power-sector receivables.","legal":"Dissenting notes in regulatory orders often form the basis of later appeals.","econ":"A per-unit charge feeds into inflation and industrial costs."}},
+    {"title":"Prime minister directs steps to stabilise wheat and flour prices","kind":"News","source":"The Nation, 7 Dec","url":"https://www.nation.com.pk/07-Dec-2026/pm-directs-steps-stabilise-wheat-flour-prices","summary":["The prime minister has directed steps to stabilise wheat and flour prices, according to The Nation. The page gives only the headline, so the measures are not stated.","Why it matters: Dawn's analysis shows wheat up about 67% since May, so the response will be judged on import timing and stock release."],"tags":["Pakistan","Economy & finance","Governance & institutions"],"lens":{"govt":"Expect directions on imports, stock release and action against hoarding; delivery dates are what matter.","econ":"Staple prices dominate the inflation basket for lower-income households.","policy":"Predictable import and procurement rules work better than one-off directions."}},
+    {"title":"A $100m philanthropic fund aims to lift women's livelihoods in Pakistan","kind":"News","source":"The Nation, 7 Dec","url":"https://www.nation.com.pk/07-Dec-2026/dollar-100m-fund-aims-boost-women-s-livelihoods","summary":["A philanthropic fund planned over five years aims to improve the livelihoods of women and children in Pakistan, where only one in four women is in the labour force."],"tags":["Pakistan","Demography & work","Economy & finance"],"lens":{"govt":"Female labour-force participation of one in four is the core gap the fund targets.","econ":"Raising women's participation is among the largest available gains in potential output.","data":"Ask for the fund's measurement framework and baseline data."}},
+    {"title":"Gaza storms hit more than 220,000 displaced people and damage 103,000 tents","kind":"News","source":"Express Tribune, 6-7 Dec","url":"https://tribune.com.pk/story/2644177/gaza-storms-affect-more-than-220000-displaced-palestinians-damage-103000-tents-media-office","summary":["The Gaza media office says three storms since 7 November have affected more than 220,000 displaced Palestinians and damaged 103,000 tents. The Pope expressed solidarity with displaced Palestinians facing flooding and heavy rain and renewed his appeal to end the Ukraine war.","These are figures from the Gaza media office, which the page does not independently confirm."],"tags":["Geopolitics","Data & statistics"],"lens":{"govt":"Winter shelter is an immediate humanitarian demand for any diplomatic agenda on Gaza.","data":"Figures come from one party's media office; compare with UN agency counts.","policy":"Shelter and relief access should be separated from the political negotiation."}},
+    {"title":"Bangladesh and India locked in a standoff over Sheikh Hasina's return","kind":"News","source":"Express Tribune, 7 Dec","url":"https://tribune.com.pk/story/2644219/bangladesh-india-locked-in-standoff-over-ex-pm-hasinas-return","summary":["Sheikh Hasina, 79, has lived in India since fleeing Bangladesh after a student-led uprising ended her 15-year rule, and Dhaka and New Delhi remain at odds over whether she should be returned."],"tags":["South Asia & the region","Geopolitics","Law & regulation"],"lens":{"govt":"A bilateral rift in South Asia complicates water talks such as the Ganges treaty renewal.","legal":"Extradition law and political-offence exceptions are the legal core.","policy":"Regional cooperation on water and trade is tied to this political dispute."}},
+    {"title":"Nigeria: death toll from central attacks rises to at least 64","kind":"News","source":"Express Tribune, 7 Dec","url":"https://tribune.com.pk/story/2644222/death-toll-from-central-nigeria-attacks-rises-to-at-least-64-red-cross","summary":["The Red Cross says at least 64 people were killed in attacks in central Nigeria. Responsibility for the attacks remained unclear."],"tags":["Geopolitics","Governance & institutions"],"lens":{"govt":"Rural insecurity in Nigeria is a case study in state capacity at the periphery.","data":"Early death tolls are revised; use the Red Cross figure as a floor."}},
+    {"title":"Express Tribune columns: refunds, withholding and trust are Pakistan's real tax problems","kind":"Opinion","source":"Express Tribune business columns, 7 Dec","url":"https://tribune.com.pk/story/2644254/tax-reforms-beyond-rate-cuts","summary":["One column argues that delayed refunds, uncertainty and withholding tax are tying up business working capital, so reform has to go beyond rate cuts. A second argues that tax compliance is a governance problem: trust and the quality of enforcement, not a tax-paying culture, shape willingness to pay.","A third column on new provinces says provinces must broaden their own revenue base before seeking a larger share of national revenue."],"tags":["Pakistan","Economy & finance","Governance & institutions"],"lens":{"govt":"Refund timeliness is a measurable service standard the revenue authority can publish.","fin":"Locked working capital raises the cost of credit for firms.","econ":"Tax administration, not only tax rates, drives compliance and growth.","policy":"Provincial revenue effort is the precondition for any larger share."}},
+    {"title":"Parliament to meet on 8 December to extend governor's rule in Khyber Pakhtunkhwa","kind":"News","url":"https://www.dawn.com/news/2049356","source":"Dawn, 6-7 Dec","summary":["A joint sitting of parliament has been called for 8 December to decide whether to extend governor's rule in Khyber Pakhtunkhwa. Under Article 234, the rule lapses after two months unless parliament approves it, and each extension can run up to two months, to a total of six.","Why it matters: approval would carry the rule to 11 February 2027, with a final extension possible to 11 April 2027. The PPP, a coalition partner whose nominee is the governor, is reported to back it; the PTI opposes it and has challenged the proclamation in court."],"tags":["Pakistan","Governance & institutions","Law & regulation"],"lens":{"govt":"A likely extension keeps the federal-provincial counter-terrorism dispute alive; the six-month constitutional ceiling sets the real deadline.","legal":"Watch the pending court challenge: the argument that the measure is too broad for a threat concentrated in 12 districts goes to proportionality.","policy":"A time-limited emergency needs an exit plan; the ceiling of 11 April 2027 forces one.","econ":"Prolonged uncertainty in a province with stalled development funds raises the cost of delay."}},
+    {"title":"Quetta corps commander visits Reko Diq to review security after the camp attack","kind":"News","url":"https://tribune.com.pk/story/2644224/quetta-corps-commander-visits-reko-diq-after-attack-reviews-security","source":"The Nation, 7 Dec","summary":["The Quetta corps commander visited Reko Diq in Chaghi to review security arrangements, a day after the government blamed India for Saturday's attack on the mining camp.","Why it matters: the project is Pakistan's flagship foreign-investment story in minerals, and the first week after an attack decides whether the operator resumes work on a credible security plan."],"tags":["Pakistan","Governance & institutions","Infrastructure"],"lens":{"govt":"Visible reassurance is the first step; the harder one is a perimeter and logistics model investors can audit.","fin":"Watch the operator's resumption announcement and any change to insurance or financing terms.","policy":"Security for strategic assets needs its own standing framework, not case-by-case responses.","eng":"The attack reportedly involved a vehicle carrying explosives, which puts access-control design at the centre of any rebuild."}},
+    {"title":"Houthis hit a power plant on Farasan Island; US says its F-16 near Iran was probably hit by another US aircraft","kind":"News","url":"https://www.dawn.com/live/iran-israel-war","source":"Dawn live blog, 7 Dec","summary":["The Houthis said they struck a power plant on Farasan Island in the Red Sea early on Monday, with no injuries reported. Separately, US Central Command says its preliminary assessment is that the F-16 downed near Iran was hit by another US aircraft that targeted it incorrectly; the pilot was rescued by an autonomous drone boat after about an hour in the water, and a full investigation is under way. Iran first claimed the shoot-down, then withdrew the claim.","Why it matters: attacks on Saudi targets are now reaching energy infrastructure and civilian landmarks, while the F-16 incident shows how crowded and error-prone the airspace around the Gulf has become."],"tags":["Geopolitics","Energy & climate"],"lens":{"govt":"Pakistan has troops and diplomacy invested in Saudi security; attacks on Saudi power infrastructure raise the stakes of that commitment.","fin":"Strikes on energy facilities keep a risk premium in oil and in Gulf credit spreads.","legal":"Friendly-fire and attribution questions matter for liability, insurance and rules-of-engagement debates.","econ":"Gulf energy disruption feeds Pakistan's import bill and remittance outlook."}},
+    {"title":"Sit-ins in Azad Kashmir's Poonch end after six months","kind":"News","url":"https://tribune.com.pk/story/2644232/banned-jaac-announces-end-to-six-month-long-sit-in-in-ajk","source":"Dawn, 7 Dec","summary":["Protest sit-ins in Poonch have ended after six months, and the Azad Kashmir prime minister welcomed the end of the sit-ins.","Why it matters: long-running local protests signal gaps in service delivery and representation; how the underlying demands are handled will decide whether the calm lasts."],"tags":["Pakistan","Governance & institutions"],"lens":{"govt":"A negotiated end is durable only if the commitments made are tracked and delivered.","policy":"Publish what was agreed and by when; unfulfilled settlements are the usual cause of repeat protests."}},
+    {"title":"Illegal call centre raided; seven foreign nationals in NCCIA custody","source":"The Nation, 7 Dec","summary":["The National Cyber Crime Investigation Agency says it busted an illegal call centre and has seven foreign nationals in custody.","Why it matters: transnational fraud operations run from cheap commercial space; enforcement and visa controls are the two levers."],"tags":["Pakistan","Law & regulation"],"lens":{"legal":"Cases of this kind test jurisdiction over foreign nationals and the evidence standards for cross-border cyber fraud.","data":"Fraud networks leave traces in telecom and payments data that regulators can screen for."}},
+    {
+     "title": "Pakistan's inflation edges up to 9.74% in November as food and transport costs bite",
+     "source": "BolNews citing PBS, 1 Dec",
+     "summary": [
+      "The Pakistan Bureau of Statistics put year-on-year consumer inflation at 9.74% for November, against 9.60% in October and 6.15% a year earlier. Month-on-month prices rose 0.52%, a slower pace than October's 1.1%, and the July–November average stands at 9.99%.",
+      "Wheat and flour were roughly 37–44% dearer than a year ago and transport prices rose 19.14%. Core inflation eased slightly in both urban and rural areas, while the State Bank still projects FY27 average inflation of 5.5–7.5%, assuming oil at $80 a barrel; it plans to revise this in January."
+     ],
+     "tags": [
+      "Pakistan",
+      "Data & statistics",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Food-staple prices, wheat above all, are driving the headline, so supply and procurement decisions will matter more than monetary signals in the coming months.",
+      "fin": "Realised inflation near 10% sits well above the State Bank's FY27 range; the January forecast revision and the $80 oil assumption are the points to test.",
+      "econ": "Core inflation is easing while headline is lifted by food and transport, which suggests supply-side pressure rather than broad demand strength.",
+      "data": "Compare the month-on-month and year-on-year series separately: the monthly rate slowed even as the annual rate rose, a base-effect pattern worth checking.",
+      "policy": "A food-led price rise falls hardest on lower-income households, so targeted relief may serve better than blanket measures."
+     }
+    },
+    {
+     "title": "Weekly price index falls 0.26% as the government nudges petrol up and diesel down",
+     "source": "PBS, 4 Dec; Dawn, 4 Dec",
+     "summary": [
+      "The Sensitive Price Indicator for the week ended 3 December showed a 0.26% decline, according to the statistics bureau's latest posting. The bureau also published its November trade summary on 2 December, but the page gave no figures.",
+      "Separately, the government raised petrol by Rs2 to Rs313 a litre and cut high-speed diesel by Re1 to Rs341, Dawn reported."
+     ],
+     "tags": [
+      "Pakistan",
+      "Data & statistics",
+      "Energy & climate"
+     ],
+     "lens": {
+      "fin": "Weekly prices are soft but fuel pricing is moving in opposite directions; watch whether diesel, the transport input, keeps easing before the next review.",
+      "econ": "A weekly decline against a near-10% annual rate shows how volatile the short series is, so avoid reading a trend from one week.",
+      "data": "The weekly SPI is a high-frequency, noisy series; the November trade release has no published figures on the page yet and should be checked directly.",
+      "policy": "Fuel prices are adjusted in small increments, so the real policy signal lies in the direction of diesel, which feeds freight and food costs."
+     }
+    },
+    {
+     "title": "Nepra tells Port Qasim power plant to fix its coal procurement before costs reach consumers",
+     "source": "Dawn, 5 Dec",
+     "summary": [
+      "The power regulator rejected an expensive coal arrangement at the Port Qasim Electric Power Company plant. It directed the company to repair its procurement process so that the cost burden on electricity users is reduced.",
+      "Dawn's summary gives no figures for the price gap, so the size of the potential saving is not known from this report."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "The regulator is willing to block fuel-cost pass-throughs, so procurement documentation will determine which costs reach tariffs.",
+      "fin": "Plants with imported-coal exposure face pass-through risk if procurement is judged uncompetitive; this affects receivables and tariff recovery.",
+      "legal": "The ruling ties cost recovery to the quality of the procurement process, which makes tender records central to any later dispute.",
+      "eng": "Fuel procurement terms are now part of plant performance review, not only heat rate and availability.",
+      "policy": "Regulatory scrutiny of fuel contracts is a tool for limiting capacity-and-fuel cost burdens on consumers without reopening power purchase agreements."
+     }
+    },
+    {
+     "title": "Aurangzeb ends US meetings, outlines G-24 priorities and meets the IMF's deputy managing director",
+     "source": "Dawn, 5 Dec; Express Tribune, 5 Dec",
+     "summary": [
+      "Finance Minister Muhammad Aurangzeb concluded a round of economic meetings in the United States, setting out Pakistan's priorities as chair of the G-24 group of developing countries. He proposed hosting a technical meeting in early February.",
+      "He also met the IMF's deputy managing director to discuss reforms, according to the Tribune. Neither report gives details of what was agreed."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Chairing the G-24 gives Pakistan an agenda-setting platform; the proposed February technical meeting is the first concrete deliverable to prepare.",
+      "fin": "Reform discussions with the IMF carry no stated outcome yet, so programme-review timing and conditions remain the items to monitor.",
+      "econ": "The G-24 chair role lets Pakistan push developing-country positions on financing and debt, though no specific proposals are reported.",
+      "policy": "Use the chairmanship to link domestic reform commitments with the international financing case, since both audiences read the same signals."
+     }
+    },
+    {
+     "title": "World Bank eyes a $100bn package for the world's 78 poorest countries",
+     "source": "Dawn, 6 Dec",
+     "summary": [
+      "Donor governments are due to pledge fresh contributions to the World Bank's International Development Association, the concessional arm that replenishes every three years. Reports point to a financing package of about $100bn for the 78 poorest countries.",
+      "The report does not say how much each donor will give, nor how the money will be split between grants and loans."
+     ],
+     "tags": [
+      "Economy & finance",
+      "Geopolitics",
+      "South Asia & the region"
+     ],
+     "lens": {
+      "govt": "Eligibility and allocation rules determine how much concessional money reaches each borrower, so early engagement with the Bank on country allocations is worthwhile.",
+      "fin": "Donor pledge sizes will signal appetite for concessional finance at a time of tight budgets in rich countries.",
+      "econ": "Concessional financing at this scale matters for debt sustainability in low-income countries, though the grant-to-loan mix is not yet reported.",
+      "policy": "The replenishment is a three-yearly decision point; the terms agreed will shape development finance until the next cycle."
+     }
+    },
+    {
+     "title": "Competition Commission fines a tractor maker Rs15m over an unproven fuel-saving claim",
+     "source": "Dawn, 6 Dec",
+     "summary": [
+      "The Competition Commission of Pakistan penalised a tractor company Rs15 million for advertising that its machines saved up to 30% more diesel than rivals' tractors, a claim the commission found unsubstantiated.",
+      "The report does not name how the commission tested the claim or whether the company will appeal."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation"
+     ],
+     "lens": {
+      "legal": "Comparative advertising claims need documented substantiation; the commission treats an unsupported superiority claim as a deceptive marketing practice subject to penalty.",
+      "govt": "The case shows the commission applying consumer-protection rules to the agricultural machinery sector.",
+      "fin": "Fines of this size are modest, but they signal rising compliance risk for listed manufacturers that make performance claims."
+     }
+    },
+    {
+     "title": "EOBI challenges the acquittal of former officials in a multi-billion-rupee pension-fund case",
+     "source": "Dawn, 6 Dec",
+     "summary": [
+      "The Employees' Old-Age Benefits Institution has appealed to the Islamabad High Court against the acquittal of eight former officials and co-accused in a corruption case involving its pension fund, which Dawn describes as running to billions of rupees.",
+      "The report does not say when the appeal will be heard."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "The appeal keeps the safeguarding of pension assets in public view; boards of social-security bodies should review their own investment controls.",
+      "legal": "An appeal against acquittal in the High Court turns on whether the trial court's findings were perverse, a high threshold for the institution to meet.",
+      "fin": "Pension-fund governance failures raise questions about asset-custody and investment-approval controls at public funds."
+     }
+    },
+    {
+     "title": "Punjab finds 5,000 businesses not taking digital payments and orders them to register",
+     "source": "Dawn, 5 Dec",
+     "summary": [
+      "The chairman of the Punjab Revenue Authority told officers to notify around 5,000 businesses that do not accept digital payments, and to have them register with the authority without delay.",
+      "The report gives no deadline or penalty, so the enforcement route is unclear."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Linking payment-acceptance data with registration is a revenue-widening method; the next question is how the authority will enforce it.",
+      "fin": "Wider digital-payment acceptance lifts transaction visibility, which may help merchant acquirers and payment providers.",
+      "legal": "Registration notices should state the legal basis and appeal route, since the report gives neither.",
+      "data": "The 5,000 figure is a count of non-accepting businesses, not of all unregistered ones, so it should not be read as the size of the tax gap."
+     }
+    },
+    {
+     "title": "Strikes hit Riyadh and tankers burn in Hormuz as six states urge de-escalation in Doha",
+     "source": "Al Jazeera, 6 Dec; Al-Monitor, 2 Dec",
+     "summary": [
+      "Al Jazeera reports strikes on Riyadh and burning tankers in the Strait of Hormuz, with diplomats from six countries meeting in Doha and calling for de-escalation, as Riyadh described it.",
+      "Oil has been volatile: Brent briefly passed $96 a barrel on 2 December after about a 5% jump the day before, following IRGC claims that five tankers hit sea mines. It fell some 18% in November after nearing $120 in October."
+     ],
+     "tags": [
+      "Geopolitics",
+      "Energy & climate",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Shipping risk in the Gulf feeds directly into import costs for Pakistan; contingency planning for fuel supply and payments is prudent.",
+      "fin": "Oil swings of 5% in a day show headline-driven risk; the State Bank's $80 oil assumption now looks distant from recent prices.",
+      "econ": "Pakistan's inflation outlook rests on an oil price well below recent levels, so a prolonged Gulf disruption is the main upside risk.",
+      "eng": "Disruption to tanker movements and LNG transit is a supply-security issue for gas- and oil-fired generation.",
+      "policy": "Diplomatic de-escalation efforts matter for energy-importing economies, which have little control over the risk itself."
+     }
+    },
+    {
+     "title": "OpenAI and Anthropic speed up work on cryptography defences as bitcoin slides to $50,000",
+     "kind": "News",
+     "url": "https://www.dawn.com/news/2049246",
+     "source": "Al Jazeera, 5 Dec; Express Tribune, 5 Dec; Dawn, 5 Dec",
+     "summary": [
+      "Al Jazeera reports that testing by the two AI companies exposed weaknesses in cryptography, prompting them to speed up defensive work. Dawn adds that US authorities urged firms to update cybersecurity protocols quickly.",
+      "The Tribune says bitcoin dipped to $50,000, its first time at that level since 2024, and Dawn says it fell another 4%. Al Jazeera's earlier report put the drop at nearly 14% on 3 December. The reports do not specify which cryptographic systems are affected."
+     ],
+     "tags": [
+      "AI & technology",
+      "Markets",
+      "Law & regulation"
+     ],
+     "lens": {
+      "fin": "A sharp bitcoin fall tied to security concerns shows how cryptography risk now enters market pricing; exposures to digital assets deserve review.",
+      "legal": "US authorities' call for prompt protocol updates points to a likely duty-of-care standard for firms handling sensitive data.",
+      "eng": "Systems that depend on current encryption standards should be inventoried now, since the reports suggest migration work is being accelerated.",
+      "data": "Check which datasets and archives rely on today's encryption, as stored data can be exposed later if cryptography is weakened.",
+      "policy": "Regulators may need coordinated timelines for cryptographic upgrades, since the report gives no technical detail to size the problem."
+     }
+    },
+    {
+     "title": "US Supreme Court agrees to hear a challenge to deportations to third countries",
+     "source": "SCOTUSblog, 4 Dec; SCOTUSblog, 2 Dec",
+     "summary": [
+      "The justices accepted a case contesting the Trump administration's practice of deporting immigrants to countries other than their own. They also took up a dispute over voting requirements in Arizona and a case on procedural requirements in criminal appeals.",
+      "Argument analysis from 2 December says the justices appeared divided on whether bans on AR-15-style rifles violate the Second Amendment."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "The third-country deportation grant and the AR-15 argument are the two cases to follow; the Court's split in the latter makes the outcome uncertain.",
+      "govt": "Immigration enforcement practices will be tested in court, with implications for agreements with receiving states.",
+      "policy": "Outcomes in these cases will set limits on executive immigration power and on state gun regulation, with effects beyond the parties."
+     }
+    },
+    {
+     "title": "US economy loses 6,000 jobs in November, against expectations of growth",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "US employment fell by 6,000 in November, contrary to forecasts of an increase. The same economy page notes TSMC's $100bn boost to its Arizona expansion and Nvidia's chief testifying to a Senate committee on China chip export controls.",
+      "The report gives no unemployment rate or revisions."
+     ],
+     "tags": [
+      "Economy & finance",
+      "Data & statistics",
+      "AI & technology"
+     ],
+     "lens": {
+      "fin": "A negative payroll print revives questions about the pace of US rate cuts; the missing unemployment rate and revisions are the details to find.",
+      "econ": "One monthly decline of 6,000 is small and within normal revision range, so wait for further releases before changing views on the labour market.",
+      "data": "Treat the first estimate with caution: payroll figures are routinely revised, and the report gives no revision data.",
+      "policy": "Chip-investment and export-control news shows industrial policy continuing alongside a cooling labour market."
+     }
+    },
+    {"title":"Shahid Kardar: Pakistan's growth stalled because its reforms were badly sequenced","kind":"Opinion","source":"Dawn column, Shahid Kardar","url":"https://www.dawn.com/news/2049572/the-infant-that-never-grew-up","summary":["Kardar argues that growth has stalled near 3% because deregulation was carried out while protection of other sectors continued. Decades of protection left industry dependent on subsidy and kept exports concentrated in textiles and cotton.","He welcomes the National Tariff Policy 2025-30 but says tariff cuts alone will not help without reliable energy, simpler taxation, access to technology and better regulation. His conclusion: incentives should reward innovation and performance, not closeness to the state."],"tags":["Pakistan","Economy & finance","Governance & institutions"],"lens":{"govt":"Sequencing is the lesson: tariff reform without energy and tax reform leaves firms exposed.","fin":"A narrow export base and a 3% growth ceiling cap earnings growth for domestic industry.","econ":"A clear statement of the supply-side constraint behind low growth; the evidence is argued, not tabulated.","policy":"Tie incentives to measurable performance such as exports and productivity."}},
+    {"title":"Umair Javed: two ways Punjab questions the status quo, and a risk in the second","kind":"Opinion","source":"Dawn column, Umair Javed","url":"https://www.dawn.com/news/2049571/self-inflicted-discomfort","summary":["Javed says most Punjab residents who question the status quo follow the PTI's critique, which blames corrupt dynasties and the establishment's support for them. A smaller but growing group instead blames people in the smaller provinces, pointing to Baloch militancy, TTP violence and alleged misrule in KP and Sindh.","He warns this second view could feed a chauvinist nationalism that casts Punjab as preyed upon by others. The column offers observation, not survey data."],"tags":["Pakistan","Governance & institutions"],"lens":{"govt":"Federation-level grievance narratives shape how security and resource-sharing decisions are received in the largest province.","data":"The claim rests on observation; a representative survey would be needed to size either group.","policy":"Resource-sharing and security policy need a public case that does not feed regional resentment."}},
+    {"title":"Analysis: what sugar deregulation risks for farmers and consumers","kind":"Analysis","source":"Dawn analysis, Ahmad Fraz Khan","url":"https://www.dawn.com/news/2049526/analysis-the-risks-sugar-deregulation-entails","summary":["A cabinet policy approved on 25 November frees the sugar sector from state control: price controls go, the minimum support price for cane is phased out, export subsidies are banned and inter-provincial movement limits are lifted. The author asks whether this will create competition or hand pricing power to a few dominant mills.","He notes that agriculture is a provincial subject after the 18th Amendment, so provinces must amend their laws or the framework must go to the Council of Common Interests. He urges stronger competition enforcement, protections for smallholders through transparent weighing, sucrose checks and timely payment, and more water-efficient cane."],"tags":["Pakistan","Economy & finance","Law & regulation","Governance & institutions"],"lens":{"govt":"The provincial legal basis is the weak point; settle it through amendments or the CCI before challenges arrive.","fin":"Mill margins and cane pricing become market outcomes; watch concentration and credit to millers.","legal":"Without provincial legislation or CCI ratification the framework may not survive court challenge.","econ":"Efficiency gains need competition enforcement to reach consumers.","policy":"Pair deregulation with a stronger competition regulator and a smallholder protection scheme."}},
+    {"title":"Farrukh Shad: Pakistan needs practical climate action, not another COP pledge","kind":"Opinion","source":"Dawn column, Farrukh Shad","url":"https://www.dawn.com/news/2049570/familiar-script","summary":["The column argues that Pakistan needs practical action on climate, not another pledge at the COP summit. The page shows only the teaser, so the specific proposals are in the full article."],"tags":["Energy & climate","Pakistan"],"lens":{"govt":"Delivery metrics matter more than pledges; publish adaptation targets with dates.","policy":"Convert summit commitments into funded domestic programmes."}},
+    {"title":"Editorial: Antibiotic overdrive","kind":"Editorial","source":"Dawn editorial","url":"https://www.dawn.com/news/2049573/antibiotic-overdrive","summary":["Dawn's editorial says Pakistanis take medicines casually and overlook the long-term harm, a concern that the headline links to antibiotic overuse. The page shows only the teaser; the full argument is in the article."],"tags":["Pakistan","Governance & institutions"],"lens":{"govt":"Over-the-counter sales of antibiotics are a regulatory gap that enforcement alone has not closed.","policy":"Prescription rules, pharmacy audits and public awareness work together."}},
+    {"title":"Editorial: the Pope's criticism of settler violence in occupied Palestine","kind":"Editorial","source":"Dawn editorial","url":"https://www.dawn.com/news/2049574/settler-violence","summary":["Dawn's editorial takes up the Pope's criticism of settler violence in the occupied Palestinian territories. The page shows only the teaser; the full argument is in the article."],"tags":["Geopolitics"],"lens":{"govt":"Pakistan's own statements on Palestine will be read against moral voices of this kind.","legal":"Settler violence raises questions of occupation law and state responsibility."}}
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "label": "Sunday 6 December 2026",
+   "items": [
+    {"title":"Government blames India for the Reko Diq camp attack and asks the UN to proscribe the BLA","kind":"News","url":"https://www.dawn.com/news/2049428","source":"Dawn, 6 Dec","summary":["Interior Minister Mohsin Naqvi said India's intelligence agency was behind the attack, citing an intercepted conversation and an August meeting in Kandahar that he says linked the TTP and BLA. He said Pakistan will ask the UN Security Council's 15 members to proscribe the BLA, and Defence Minister Khawaja Asif spoke of a plan for transnational state terrorism. These are official allegations; the banned BLF has itself claimed the attack.","Balochistan Chief Minister Sarfraz Bugti said the camp holds 1,702 workers, that a vehicle carrying about 2,000 kg of explosives was engaged at 150 metres and blew up, and that the SSG rescued the hostages and killed the attackers on 5 December."],"tags":["Pakistan","Geopolitics","South Asia & the region"],"lens":{"govt":"Attribution is a diplomatic choice with consequences: it moves a security failure onto the India and Afghanistan files.","legal":"Proscription at the Security Council needs evidence the permanent members accept; the intercepted-conversation claim has not been tested in public.","policy":"Attribution should rest on evidence that allies and investors can examine; claims alone do not rebuild confidence.","data":"Dates, places and casualty counts differ between statements; use consolidated official figures when they appear."}},
+    {"title":"Reko Diq: Barrick suspends operations; Islamabad says the project will go ahead","kind":"News","url":"https://www.dawn.com/news/2049413","source":"Dawn, 5-7 Dec","summary":["Barrick said all Reko Diq operations were suspended and that the safety of its people is its priority. The Foreign Office puts the dead at five Pakistanis, one Australian and two South Africans, and condemnations came from the US, UK, Saudi Arabia, Australia, South Africa and others. Khawaja Asif said the project will go ahead; Bugti acknowledged a breach of trust that the government must try to regain.","Why it matters: Reko Diq is the main test case for foreign direct investment in minerals. Resumption terms, security cost and insurance will shape what other investors price in."],"tags":["Pakistan","Economy & finance","Infrastructure"],"lens":{"govt":"Investor confidence is the real casualty; a credible security and resumption plan matters more than statements.","fin":"Watch sovereign spreads, project-finance partners and insurers for any change in terms.","legal":"Force majeure, security obligations and indemnities in the project agreements will be examined closely.","econ":"A delay would defer the expected export and FDI contribution of the project.","policy":"A dedicated protection framework for strategic assets is now an investment-policy question, not only a security one."}},
+    {"title":"German foreign minister in Islamabad: GSP+, trade, students and Pakistan's mediation role","kind":"News","url":"https://www.dawn.com/news/2049420","source":"Dawn, 6 Dec","summary":["Germany's Foreign Minister Johann Wadephul met Field Marshal Asim Munir and Deputy Prime Minister Ishaq Dar on a two-day visit marking 75 years of relations. Dar sought continued German support for Pakistan's GSP+ trade status, which runs to 2027, pitched German investment in renewables within special economic zones, critical minerals and hydrogen, and asked for student visas and a skilled-labour mobility MoU.","Wadephul thanked Pakistan for acting as a communication channel between Washington and Tehran and said Europe is suffering from the Hormuz blockade. The next R4 and E4 meeting is set for 18 December in Germany."],"tags":["Pakistan","Geopolitics","Economy & finance","Law & regulation"],"lens":{"govt":"GSP+ renewal is the most valuable ask for exporters; compliance reporting should be treated as a deliverable with dates.","fin":"Preferential access supports textile and apparel earnings; its loss would hit margins and the current account.","legal":"GSP+ depends on implementing core conventions; the EU has flagged compliance issues.","econ":"About 50 German firms operate in Pakistan, and both sides say trade is below its potential.","policy":"A mobility MoU for skilled labour could turn student and worker demand into remittances if the sectors are well chosen."}},
+    {"title":"Houthi drone strikes Riyadh's Faisaliah Tower; Doha diplomats call for de-escalation","kind":"News","url":"https://www.dawn.com/live/iran-israel-war","source":"Al Jazeera and Dawn live blog, 6 Dec","summary":["A Houthi drone struck the Faisaliah Tower in central Riyadh on Sunday evening, with no injuries reported at first; the Houthis called it a response to Saudi strikes in Yemen. Separately, a tanker was hit by an unknown projectile about 13 nautical miles east of Khor Fakkan off the UAE, and the crew were safe. Diplomats meeting at the Doha Forum called for de-escalation.","Why it matters: an attack on a landmark in the capital of a close partner raises risk for Gulf-based workers and for the remittances and energy supply Pakistan depends on."],"tags":["Geopolitics","Energy & climate","Pakistan"],"lens":{"govt":"Pakistan's security commitments to Saudi Arabia and its mediation role with Iran pull in the same direction only if messaging stays disciplined.","fin":"Expect continued risk premia in oil and regional credit.","legal":"War-risk cover for shipping and property is where the legal exposure is concentrated.","econ":"Remittances from the Gulf and the import bill are the two channels into Pakistan.","data":"Track attacks per week by type and location; counts are rising, not easing."}},
+    {"title":"Iran says the ball is in Washington's court on its Hormuz proposal; Tehran hails the ECO summit","kind":"News","url":"https://www.dawn.com/live/iran-israel-war","source":"Dawn live blog, 6 Dec","summary":["Foreign Minister Abbas Araghchi said Iran's proposal to reopen the Strait of Hormuz and start talks awaits an American reply. A deputy foreign minister said it was delivered with Qatari and Pakistani help. President Pezeshkian said hosting the ECO summit had thwarted US efforts to divide the region and argued that regional cooperation can blunt sanctions.","Why it matters: Pakistan is a named channel in the diplomacy while also being an importer hurt by the closed strait; a US reply would move oil and freight faster than any other event."],"tags":["Geopolitics","Pakistan","Energy & climate"],"lens":{"govt":"Pakistan's facilitation role is acknowledged by both Iran and Germany; keep it procedural and avoid positioning.","fin":"A reopening would lower the oil risk premium; the absence of a reply keeps it.","legal":"Sanctions exposure of any ECO payment or barter arrangement should be reviewed before announcement.","econ":"Strait status is the largest swing factor for inflation and the import bill in the near term.","policy":"Contingency plans for a prolonged closure should assume months, not weeks."}},
+    {"title":"Israel says it killed the head of Hamas's armed wing in Gaza","kind":"News","url":"https://www.dawn.com/news/2049440","source":"Dawn and Al Jazeera, 6 Dec","summary":["Israel said it killed Nafez Sabih, a senior Hamas commander, in a strike in Gaza, and a relative confirmed his death. Dawn counts it as the fifth killing of the group's armed-wing chief since October 2023.","Why it matters: repeated strikes on commanders test whether the ceasefire architecture and any political settlement can hold."],"tags":["Geopolitics"],"lens":{"govt":"Watch the response of mediators; the strike narrows room for the next phase of talks.","legal":"Targeted-killing legality and proportionality remain contested in international law.","policy":"Durable arrangements depend on a governance plan for Gaza, not on removing individual commanders."}},
+    {"title":"PTI rejects claim that Bushra Bibi refused treatment; says it will contest Punjab local polls","kind":"News","url":"https://www.dawn.com/news/2049432","source":"Dawn, 6 Dec","summary":["The PTI rejected what it called a misleading narrative that Bushra Bibi refused medical treatment, and said the party will still take part in Punjab's local elections, set for 7 February.","Why it matters: participation by the largest opposition party shapes the legitimacy and turnout of the local government polls."],"tags":["Pakistan","Governance & institutions"],"lens":{"govt":"Contesting the polls keeps the party inside the process; disputes over detainee welfare feed the wider political standoff.","legal":"Access to medical care for detainees can become petitions before the high courts.","policy":"Local elections are the cheapest place to widen participation; keep nomination processes clean."}},
+    {"title":"Gold crosses Rs400,000 per tola","source":"Express Tribune, 6 Dec","summary":["Express Tribune reports that gold has crossed Rs400,000 per tola.","Why it matters: a high gold price is a store-of-value signal in a year of war and inflation near 10%."],"tags":["Markets","Economy & finance","Pakistan"],"lens":{"fin":"Gold at this level reflects hedging against war, inflation and currency risk.","econ":"Household savings are moving toward hard assets while financial returns look uncertain."}},
+    {
+     "title": "US proposes cutting dollar access for UBL's UAE branches over alleged Iran sanctions evasion",
+     "source": "Khaleej Times, 3 Dec; Dawn, 4 Dec",
+     "summary": [
+      "On 2 December the US Treasury's financial crimes unit proposed restricting dollar correspondent banking for the UAE branches of United Bank Limited. It alleges those branches handled more than $775 million since January 2024 for firms possibly linked to Iranian shadow banking, and it sanctioned a Dubai relationship manager. The Treasury says the measure covers only the UAE operations, and it is not yet in force pending a 30-day consultation.",
+      "UBL has opened an internal investigation and says it will cooperate with the State Bank of Pakistan, the UAE central bank and US authorities. Dawn reports that the State Bank says domestic operations are unaffected and that it is coordinating with the bank and overseas authorities."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Law & regulation",
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "Prepare a position for the 30-day consultation window, since the Treasury has confined the proposal to UAE branches and the rule is not yet in force.",
+      "fin": "Track the consultation outcome and any spread to other Pakistani banks' correspondent lines; UBL's response is due within the 30 days.",
+      "legal": "The allegations concern sanctions-compliance failures at branch level, so the bank's reply and any individual designations will define its exposure.",
+      "policy": "Regulators should keep the UAE-versus-domestic distinction explicit to limit confidence effects on the wider banking system."
+     }
+    },
+    {
+     "title": "Aurangzeb meets IMF officials as the board prepares to review Pakistan's programme",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Finance Minister Aurangzeb met International Monetary Fund officials while the Fund's board readies a review of Pakistan's progress under its $7bn Extended Fund Facility and the $1.4bn Resilience and Sustainability Facility.",
+      "The report gives no board date, disbursement amount or conditions, so those remain to be confirmed from official IMF releases."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Have the programme's pending structural benchmarks documented before the board meets, since the report names no date or conditions.",
+      "fin": "Watch for the board date and any tranche size; both are unstated in current reporting.",
+      "econ": "The two facilities together anchor external financing, so the review outcome bears on reserves and the exchange-rate outlook.",
+      "policy": "Treat the review as a checkpoint on fiscal and climate-resilience commitments, not only a financing event."
+     }
+    },
+    {
+     "title": "Government to refund Rs8.54bn to 98 per cent of 2026 Haj pilgrims",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "The government will return Rs8.54bn in savings to roughly 98 per cent of those who performed Haj in 2026. About 2,899 pilgrims, around 2 per cent, will receive nothing because no savings were recorded against their costs."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Be ready to explain why savings were recorded for most pilgrims but not for about 2,899, since that gap will draw questions.",
+      "policy": "Publish the method for attributing savings to individual pilgrims so the refund rule is seen as consistent."
+     }
+    },
+    {
+     "title": "Uzbekistan and Pakistan's investment council target $2bn in trade",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "Uzbekistan's ambassador called on the Special Investment Facilitation Council, and both sides set a goal of $2 billion in bilateral trade. The page gives no timeframe or baseline figure for the target."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "South Asia & the region"
+     ],
+     "lens": {
+      "govt": "Ask for a dated roadmap and the current trade baseline, because the announced $2bn target comes with neither.",
+      "econ": "Without a stated baseline or timeline the target cannot yet be judged against current Central Asian trade flows."
+     }
+    },
+    {
+     "title": "Dar heads to the Doha Forum as Qatar's prime minister urges dialogue",
+     "source": "Dawn, 4 Dec; Al Jazeera, 5 Dec",
+     "summary": [
+      "Deputy Prime Minister Dar travelled to Qatar to take part in the Doha Forum on 5 December and is expected to hold bilateral meetings there.",
+      "At the forum, Qatar's prime minister called for dialogue \"to save lives\", and Al Jazeera reports that leaders and ministers are discussing cooperation and less reliance on Washington in diplomacy."
+     ],
+     "tags": [
+      "Pakistan",
+      "Geopolitics",
+      "South Asia & the region"
+     ],
+     "lens": {
+      "govt": "Use the bilateral meetings to test Gulf appetite for mediation while the Hormuz crisis and Saudi security concerns continue.",
+      "policy": "Calls to reduce reliance on Washington signal a more crowded mediation field that Pakistan's diplomacy must position within."
+     }
+    },
+    {
+     "title": "IRGC says five tankers are ablaze in Hormuz; Iran's foreign minister says the US has met no war goals",
+     "source": "Al Jazeera, 5 Dec",
+     "summary": [
+      "Iran's Revolutionary Guard navy says five tankers are on fire in the Strait of Hormuz, and Foreign Minister Abbas Araghchi says the United States has achieved none of its aims in the war. The page's preview carries only the Guard's claim, with no independent confirmation.",
+      "Dawn reported on 4 December that Brent crude had slipped to $93.18 on stock builds, so any confirmed disruption would test that easing."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Geopolitics",
+      "Markets"
+     ],
+     "lens": {
+      "govt": "Keep fuel-import contingency plans live, since shipping risk in Hormuz can quickly override the recent easing in crude prices.",
+      "fin": "Treat the claim as unverified, and watch freight, insurance and Brent for confirmation before repricing energy exposure.",
+      "econ": "Renewed tanker losses would reverse the inventory-driven fall in oil and feed through to import bills and inflation."
+     }
+    },
+    {
+     "title": "Supreme Court to hear challenge to deportations to third countries, and an Arizona voting case",
+     "source": "SCOTUSblog, 4 Dec",
+     "summary": [
+      "The US Supreme Court will hear a challenge to the Trump administration's practice of removing immigrants to countries other than their own. It will also take up a case on voting requirements in Arizona.",
+      "SCOTUSblog's accompanying column criticises the administration's handling of due process in such removals; the page gives no hearing dates."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "Third-country removal raises due-process and notice questions that the Court will now address, and the Arizona case may bear on state voting-eligibility rules.",
+      "policy": "Both grants could reset federal-state and executive-judicial boundaries, so watch the briefing schedule rather than the headlines."
+     }
+    },
+    {
+     "title": "John Bolton sentenced to six months in prison in classified documents case",
+     "source": "Al Jazeera, 5 Dec",
+     "summary": [
+      "Former national security adviser John Bolton, now a critic of Donald Trump, received a six-month prison sentence in the classified documents case. He wrote to the presiding judge expressing \"profound\" regret for his actions."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "A custodial sentence, even a short one, shows how courts treat mishandling of classified material when the defendant accepts responsibility."
+     }
+    },
+    {
+     "title": "NESO's new battery and stability contracts are expected to save consumers about £9bn",
+     "source": "Power Technology and NESO, early Dec (page last updated 3 Dec)",
+     "summary": [
+      "Britain's system operator NESO has announced new battery and grid-stability agreements that it says will save energy consumers about £9bn. Power Technology puts the saving at roughly $11bn; its page carries no item dates, so the timing rests on NESO's own announcement.",
+      "The deals buy stability services such as inertia from batteries and other providers, which lets the grid carry more renewable output."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Infrastructure"
+     ],
+     "lens": {
+      "eng": "Contracting stability from batteries rather than conventional plant shows a route to high-renewables grids; check the technical specifications behind the claimed savings.",
+      "econ": "The headline saving is the operator's own projection, so test its baseline assumptions before relying on it.",
+      "policy": "Procuring stability as a market service is a design choice other grid operators facing rising renewables may study."
+     }
+    },
+    {
+     "title": "UK intelligence chief urges leaders to \"act now\" on AI risks; a study warns of mass profiling",
+     "source": "Al Jazeera, 4 Dec and 5 Dec",
+     "summary": [
+      "MI6 chief Blaise Metreweli told the Doha Forum that world leaders should act quickly to contain the risks posed by artificial intelligence. Separately, a study reported on 4 December warns that AI can enable mass surveillance and profiling of the public.",
+      "Neither page gives specific proposals or findings beyond these headlines."
+     ],
+     "tags": [
+      "AI & technology",
+      "Governance & institutions",
+      "Law & regulation"
+     ],
+     "lens": {
+      "govt": "Expect more pressure for state-level AI risk frameworks; neither item details concrete measures yet.",
+      "legal": "Surveillance and profiling concerns point to data-protection and proportionality rules as the likely legal battleground.",
+      "data": "Profiling capacity depends on the data held, so review what personal data your systems collect and how long they keep it.",
+      "policy": "Security and civil-liberty arguments are converging on AI, so regulatory design must balance both."
+     }
+    },
+    {
+     "title": "TSMC announces a $100bn Arizona expansion; Nvidia's chief testifies on China chip exports",
+     "source": "Al Jazeera, 3 Dec and 4 Dec",
+     "summary": [
+      "TSMC announced a $100bn investment to expand its Arizona operations, at a groundbreaking ceremony attended by Donald Trump, citing rising AI-driven demand for chips.",
+      "A day earlier, Nvidia chief Jensen Huang testified before the Senate Banking Committee on export controls and the suspected diversion of advanced AI chips to China."
+     ],
+     "tags": [
+      "AI & technology",
+      "Markets",
+      "Geopolitics"
+     ],
+     "lens": {
+      "fin": "Chip supply-chain risk is shifting toward US-based capacity, and export-control rulings now directly affect valuations across the semiconductor chain.",
+      "policy": "Industrial subsidy and export control are being used together, so assess their combined effect before designing local incentives."
+     }
+    },
+    {
+     "title": "WEF projects 89m net new jobs as AI touches 79 per cent of roles",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "A World Economic Forum report projects that AI will touch 79 per cent of roles, creating 19 million jobs and displacing 18 million, while 89 million net jobs emerge overall amid a global skills crisis. It warns that one in seven workers may not receive the training they need."
+     ],
+     "tags": [
+      "AI & technology",
+      "Demography & work",
+      "Data & statistics"
+     ],
+     "lens": {
+      "govt": "Skills provision, not job counts alone, is the binding constraint the report highlights.",
+      "econ": "Net gains conceal heavy churn, since displaced and created jobs differ in skills, location and pay.",
+      "data": "Check how the 79 per cent exposure measure and the net-jobs figure were defined before reusing them in analysis.",
+      "policy": "One in seven workers lacking training suggests reskilling programmes should target displaced workers first."
+     }
+    },
+    {
+     "title": "Pakistan Bureau of Statistics posts November trade and inflation reports",
+     "source": "Pakistan Bureau of Statistics, 1-4 Dec",
+     "summary": [
+      "The Bureau's site lists a monthly inflation report for November (posted 1 December) and a summary of foreign trade statistics for November (posted 2 December). The landing page displays no figures from either release.",
+      "Its statistics panel shows a 0.5 per cent monthly CPI change for October, and a weekly price indicator change of minus 0.26 per cent for the week to 3 December."
+     ],
+     "tags": [
+      "Pakistan",
+      "Data & statistics",
+      "Economy & finance"
+     ],
+     "lens": {
+      "data": "Pull the full November tables for trade and CPI directly from the Bureau; the landing page shows only headline panel values for earlier periods.",
+      "econ": "The weekly price indicator's small fall is one week's reading, so confirm direction against the monthly series before drawing conclusions."
+     }
+    },
+    {"title":"Dawn editorial: the Reko Diq attack and what Pakistan must do next","kind":"Editorial","source":"Dawn editorial","url":"https://www.dawn.com/news/2049575/reko-diq-attack","summary":["Dawn argues the attack is part of a wider threat from anti-state groups, which the state links to India and Afghanistan-based actors, but that the main internal driver is alienation in Balochistan fed by joblessness, underdevelopment, rights concerns and unfair resource distribution.","It says investor confidence needs security as well as sound economic policy, and recommends dismantling the external networks behind militancy, rebuilding public trust in Balochistan, empowering nationalist parties that work within the constitution, and investigating how the breach at such a high-profile site happened."],"tags":["Pakistan","Governance & institutions","Geopolitics"],"lens":{"govt":"Pairs a security response with a political one; the internal investigation of the breach is the first deliverable.","fin":"Investors will read the follow-up on site security more closely than the statements.","policy":"Treating Baloch grievances as a policy file, not only a security one, is the editorial's central recommendation."}},
+    {"title":"Fahd Husain: how should Pakistan respond to terror at Reko Diq?","kind":"Opinion","source":"Express Tribune op-ed, Fahd Husain","url":"https://tribune.com.pk/story/2644090/how-do-we-respond-to-terror-in-reko-diq","summary":["Husain argues that the attack should end business as usual because the current counter-terrorism approach is failing. He names four drivers: Taliban-ruled Afghanistan sheltering militants, Indian backing for them, Baloch grievances that militants exploit, and political ambivalence at home.","He recommends squeezing militant havens in Afghanistan, possibly with escalated military action and a rethink of Pakistan's approach to the Kabul government, building an evidence-based case against India, and pairing security measures with engagement on Baloch grievances."],"tags":["Pakistan","Geopolitics","South Asia & the region"],"lens":{"govt":"A hard-line option set; each step toward Kabul carries escalation and diplomatic costs worth weighing.","legal":"Cross-border action and the evidence case against India both raise international-law questions.","policy":"The most useful part is the combination: pressure on havens plus engagement at home."}},
+    {"title":"Editorial: prudence must prevail as US-Iran hostilities widen","kind":"Editorial","source":"Express Tribune editorial","url":"https://tribune.com.pk/story/2644086/prudence-must-prevail","summary":["The editorial warns that escalating US-Iran hostilities, including tanker mine strikes near Fujairah and a US F-16 crash near Hormuz, could widen into a regional war that hits developing economies hardest.","It backs the prime minister's offer to host US-Iran talks in Islamabad, noting that the interim peace deal reached in June did not last, and urges both sides to make concessions toward a settlement that accounts for regional interests."],"tags":["Geopolitics","Pakistan","Energy & climate"],"lens":{"govt":"The editorial endorses Pakistan's mediation offer; the June deal's collapse shows how fragile any arrangement is.","econ":"A wider war hits energy importers hardest, through oil, freight and remittances.","policy":"Keep mediation procedural and prepare for a long closure of the strait."}},
+    {"title":"Dr Muhammad Ali Ehsan: what has changed in Pakistan's Moscow calculus, 57 months on","kind":"Opinion","source":"Express Tribune op-ed, Dr Muhammad Ali Ehsan","url":"https://tribune.com.pk/story/2644089/57-months-later-what-changed-in-pakistans-moscow-calculus","summary":["The author argues that renewed engagement with Moscow, marked by the prime minister's visit, is risky because it could strain ties with Washington and leave Pakistan caught between rival blocs. He lists changes since Imran Khan's 2022 trip: Pakistan's economic and energy needs, shifting US-Russia relations, and the India and Afghanistan factors.","He recommends protecting existing partnerships and building the institutional capacity for strategic autonomy, and describes the relationship as geopolitical convergence, not an alliance."],"tags":["Pakistan","Geopolitics","Energy & climate"],"lens":{"govt":"Treat Russia as a bounded partnership; avoid signalling alignment against any other partner.","fin":"Energy and payment arrangements with Russia carry sanctions exposure that banks will price.","policy":"Strategic autonomy needs institutional capacity, not only declarations."}},
+    {"title":"Analysis: policy missteps and import delays fuel the wheat crisis","kind":"Analysis","source":"Dawn analysis, Ahmad Fraz Khan, 6 Dec","url":"https://www.dawn.com/news/2049353/analysis-policy-missteps-import-delays-fuel-wheat-crisis","summary":["Dawn's analysis says the crisis is not a crop failure but the result of avoidable decisions: the government stopped large-scale procurement early this year, private buyers bought too little, and imports were delayed. Wheat has risen about 67%, from Rs98 a kg in May to Rs164 in December, and flour sells at around Rs188-200 a kg.","Output was 29.61 million tonnes against consumption of 31-32 million. Millers urged imports of 2.5-3 million tonnes in May, when global prices were about $270-280 a tonne; the Economic Coordination Committee raised the import ceiling from 1 million to 2.5 million tonnes only on 27 November, by which time prices were $339-348. Separately, Dawn reports flour prices rising in Sindh, which expects 450,000 tonnes of imported wheat."],"tags":["Pakistan","Economy & finance","Governance & institutions","Data & statistics"],"lens":{"govt":"Timely imports and stock monitoring would have been cheaper than late action at higher global prices.","fin":"Food inflation is a direct input to the rate path; wheat is the main swing item.","econ":"A 67% rise in the staple is a large real-income shock for lower-income households.","data":"Compare stock estimates, import ceilings and price series; the article's figures come from several sources.","policy":"A predictable procurement and import rule that does not strain the budget is the recommendation."}},
+    {"title":"Lahore's 2050 master plan approved by the LDA, with child-friendly proposals","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049359/2050-master-plan-of-lahore-division-gets-ldas-nod","summary":["The Lahore Development Authority has approved the 2050 master plan for Lahore division, which for the first time includes UNICEF proposals to make the city child-friendly."],"tags":["Pakistan","Infrastructure","Governance & institutions"],"lens":{"govt":"A master plan matters only if zoning is enforced; watch the implementation rules.","eng":"Mobility, drainage and public-space standards are where the plan will be tested.","policy":"Child-friendly design standards could be a model for other cities."}},
+    {"title":"Bangladesh seeks talks with India as the Ganges water treaty nears expiry","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049430/bangladesh-eager-for-india-talks-as-ganges-water-treaty-nears-expiry","summary":["Without renewal or a new agreement, India will no longer be bound by the formula that guarantees downstream water releases to Bangladesh under the Ganges treaty."],"tags":["South Asia & the region","Geopolitics","Energy & climate"],"lens":{"govt":"Transboundary water arrangements in the region are under strain; compare with the Indus Waters Treaty position.","legal":"Expiry removes a treaty obligation; a new text or interim arrangement is needed.","policy":"Water-sharing deals should carry dispute-resolution and data-sharing terms."}},
+    {"title":"Eisenkot says he has formed an Israeli government, but is short of a majority","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era","summary":["Opposition leader Gadi Eisenkot said just before the Sunday midnight deadline that he had formed an emergency government, which he will put to a Knesset confidence vote this week. Al Jazeera's explainer counts 46 confirmed votes against the 61 needed in the 120-seat house; seven ultra-Orthodox UTJ members are undecided and could decide the outcome."],"tags":["Geopolitics","Governance & institutions"],"lens":{"govt":"A change of government in Israel would reset the diplomacy around Gaza and Iran.","policy":"Coalition terms on military-service exemptions are the sticking point to follow."}},
+    {"title":"UN warns Asia-Pacific water use will rise 55% by 2050","kind":"News","source":"Dawn, 6 Dec","url":"https://www.dawn.com/news/2049330/asia-pacific-faces-mounting-water-scarcity-un-warns","summary":["A UN warning says regional water consumption is projected to rise 55% by 2050, adding to scarcity across Asia and the Pacific."],"tags":["Energy & climate","South Asia & the region","Data & statistics"],"lens":{"govt":"Water security is a first-order planning issue for Pakistan's agriculture and power sectors.","data":"Check the baseline year and definition of consumption before using the 55% figure.","policy":"Pricing, efficiency and storage are the levers."}}
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "label": "Saturday 5 December 2026",
+   "items": [
+    {"title":"Eight killed in the Reko Diq camp attack in Chagai; hostages rescued","kind":"News","url":"https://www.dawn.com/news/2049174","source":"Dawn, 5-6 Dec","summary":["Militants attacked the Reko Diq mining camp in Balochistan's Chagai district on Saturday and took hostages. The government says eight people died, including three foreigners, and seven attackers were killed in a day-long operation; more than 1,000 people were rescued and a soldier was among the dead. The banned BLF claimed responsibility.","Why it matters: Reko Diq is the country's flagship foreign-investment project in minerals, so security there carries national weight."],"tags":["Pakistan","Governance & institutions","Infrastructure"],"lens":{"govt":"Protection of strategic assets and foreign nationals is now a first-order policy issue.","fin":"Mining investors will price security risk and insurance into their plans.","legal":"Operators' duty-of-care and security obligations come under review.","policy":"A joint federal-provincial protection framework should be public, funded and audited."}},
+    {
+     "title": "UBL opens internal probe after US Treasury moves against its UAE branches",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "United Bank Limited says it has begun an internal review after the US Treasury announced a proposed action against the bank's operations in the United Arab Emirates. The Treasury said the measure touches only the UAE branches, not the bank's Pakistani business.",
+      "Dawn separately reports that the Pakistan Stock Exchange fell by about 2,800 points in one session, with an analyst attributing nearly half of that day's loss to UBL's shares. The reports give no further detail on the nature of the proposed action."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Markets",
+      "Law & regulation"
+     ],
+     "lens": {
+      "govt": "Watch correspondent-banking and sanctions-compliance signals, since the Treasury has limited its action to UAE branches for now.",
+      "fin": "Check exposure to UBL and sector-wide sentiment; one bank accounted for roughly half of a 2,800-point index fall.",
+      "legal": "Cross-border compliance and disclosure duties are the live issues while the proposed action and internal probe run their course.",
+      "econ": "A confidence shock to the banking sector can tighten credit and raise the cost of external financing.",
+      "policy": "Regulators should clarify the boundary between UAE and domestic operations to prevent contagion."
+     }
+    },
+    {
+     "title": "Finance Minister Aurangzeb presses Treasury Secretary Bessent for deeper economic ties",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "Pakistan's finance minister met US Treasury Secretary Scott Bessent to discuss the country's reform programme and regional developments, and asked for broader economic engagement with Washington.",
+      "The report is brief and records no agreed measures or figures; it does not say whether the UBL matter was raised."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "The meeting signals a channel for economic diplomacy, though no concrete commitments were reported.",
+      "fin": "Look for follow-through on trade, investment or financing; none has been announced yet.",
+      "policy": "Reform credibility with Washington matters alongside multilateral lenders, so sequencing of commitments deserves care."
+     }
+    },
+    {
+     "title": "Nepra rejects Power Division's Rs88bn advance fuel cost adjustment plan",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "The electricity regulator has blocked a Power Division proposal to recover about Rs88bn through advance fuel cost adjustments, saying the plan has no trigger points. Industrial users also objected to a three-month recovery window.",
+      "The decision leaves open how the utility will recover costs at a time when fuel prices are volatile."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Governance & institutions",
+      "Law & regulation"
+     ],
+     "lens": {
+      "govt": "The regulator has pushed back on the Power Division, so any revised mechanism will need explicit triggers and a gentler recovery path.",
+      "fin": "Recovery timing affects utility cash flow and circular-debt risk; industrial tariffs stay a pressure point.",
+      "legal": "The ruling shows the regulator's insistence on defined rules before costs are passed on to consumers.",
+      "eng": "Fuel-mix and dispatch decisions drive the adjustment, so cost transparency by plant matters.",
+      "policy": "Advance recovery without triggers invites challenge; a rule-based formula is the more defensible design."
+     }
+    },
+    {
+     "title": "IT sector pushes services exports up 23 per cent to $3.72bn in July to October",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Pakistan's services exports reached $3.72bn in the first four months of the fiscal year, a rise of 23 per cent, with information technology the main driver.",
+      "The report does not break out the figures by sub-sector or compare them with imports."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Data & statistics",
+      "AI & technology"
+     ],
+     "lens": {
+      "govt": "IT is delivering the fastest export growth reported here; enabling policies for it are worth protecting.",
+      "fin": "Services inflows help the external balance and rupee outlook, though the data is only four months.",
+      "econ": "Services are offsetting goods weakness; check whether the gain persists beyond October.",
+      "data": "Compare the 23 per cent rise with the State Bank's monthly services series and the prior-year base."
+     }
+    },
+    {
+     "title": "Planning minister says policy delays hold back $4.2bn power equipment localisation",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Ahsan Iqbal urged that regulations for ancillary services and an indigenisation plan be developed as a priority, saying delays are limiting a localisation opportunity worth $4.2bn in power equipment.",
+      "The article does not set out which equipment categories or timelines are involved."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Infrastructure",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Regulatory gaps, not capacity alone, are the stated bottleneck; the ministry wants rules finalised first.",
+      "econ": "Localisation could reduce import dependence but depends on credible demand and standards.",
+      "eng": "Manufacturers need clear specifications and ancillary-service rules before committing capital.",
+      "policy": "Pair an indigenisation plan with procurement signals so domestic supply has a buyer."
+     }
+    },
+    {
+     "title": "Weekly price indicator slips 0.26 per cent in the week to 3 December",
+     "source": "Pakistan Bureau of Statistics, 4 Dec",
+     "summary": [
+      "The Bureau's Sensitive Price Indicator for the week ended 3 December shows a weekly change of minus 0.26 per cent. The bureau also published its November inflation report and foreign trade summary, but the pages reviewed did not state their headline figures.",
+      "A monthly CPI change of 0.5 per cent shown on the site is labelled for October, so it should not be read as the November outcome."
+     ],
+     "tags": [
+      "Pakistan",
+      "Data & statistics",
+      "Economy & finance"
+     ],
+     "lens": {
+      "fin": "A weekly dip is a short-run signal; wait for the November CPI figure before adjusting rate expectations.",
+      "econ": "Weekly SPI is volatile and food-heavy, so it is a weak guide to underlying inflation.",
+      "data": "Check the table's base period and the label on the 0.5 per cent figure before quoting either series.",
+      "policy": "Use the November CPI and trade releases, not the weekly index, for decisions on support prices."
+     }
+    },
+    {
+     "title": "Wheat shortage: Khyber Pakhtunkhwa millers seek double quota as Sindh approves imports",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Millers in Khyber Pakhtunkhwa say the province needs 10,000 to 12,000 metric tons of wheat daily against an official allocation of 3,000 tons. Sindh's cabinet meanwhile approved importing 150,000 tonnes through the Trading Corporation, due at Karachi port by 15 January 2027.",
+      "The reports point to a flour supply squeeze and price pressure, but give no national stock figures."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Provincial quotas and import timing are mismatched; federal coordination on allocation is the immediate decision.",
+      "econ": "Staple supply gaps feed food inflation, which hits low-income households hardest.",
+      "data": "Reconcile daily demand claims with official stock and allocation figures before relying on either.",
+      "policy": "Imports landing in January leave a gap; interim allocation rules matter more than the import volume."
+     }
+    },
+    {
+     "title": "Brent falls to $93.18 as inventories build",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "February Brent futures fell $2.15, or 2.26 per cent, to $93.18 a barrel on a build in inventories. The drop comes while the Strait of Hormuz remains a source of supply risk.",
+      "Dawn's report does not say how much of the move reflects stock data and how much geopolitics."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Markets",
+      "Pakistan"
+     ],
+     "lens": {
+      "fin": "Crude is still above $90, so energy-cost pass-through and import-bill risk remain even after the dip.",
+      "econ": "Lower oil eases the current account, but the level is still elevated for an importer.",
+      "eng": "Fuel-cost assumptions in power and logistics planning should keep a wide range.",
+      "data": "Track inventory prints against the futures curve to separate stock effects from risk premium."
+     }
+    },
+    {
+     "title": "Iran's Rezaei says Hormuz stays closed until seven conditions are met",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "Mohsen Rezaei, a senior Iranian security figure, said the Strait of Hormuz will remain closed until Iran's seven conditions are satisfied, and argued that President Trump lacks the courage to admit defeat.",
+      "The report does not list the seven conditions in the portion reviewed."
+     ],
+     "tags": [
+      "Geopolitics",
+      "Energy & climate",
+      "Pakistan"
+     ],
+     "lens": {
+      "govt": "A stated precondition for reopening implies no near-term relief; plan fuel supply on a prolonged-closure basis.",
+      "fin": "Price the risk of continued disruption into oil, freight and insurance assumptions.",
+      "policy": "Diplomatic exits depend on terms not yet public; contingency planning is safer than waiting for a deal."
+     }
+    },
+    {
+     "title": "US Supreme Court appears split on bans on AR-15-style rifles",
+     "source": "SCOTUSblog, 2 Dec",
+     "summary": [
+      "Justices appeared divided during oral argument over whether state bans on AR-15-style semiautomatic rifles violate the Second Amendment, according to SCOTUSblog's report of the session.",
+      "The Court has not yet ruled; the article describes the tenor of argument only."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "No decision yet; a ruling could set the test for assessing arms restrictions, so the split at argument is the main signal.",
+      "policy": "Legislators should draft with the likely scrutiny standard in mind until the Court clarifies it."
+     }
+    },
+    {
+     "title": "US Strategic Petroleum Reserve falls to about 270.5 million barrels, a 40-year low",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "The US emergency crude reserve has dropped to roughly 270.5 million barrels, its lowest level in more than four decades.",
+      "The report does not explain the drawdown or say how it relates to the Hormuz disruption."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Geopolitics",
+      "Markets"
+     ],
+     "lens": {
+      "govt": "A depleted buffer in the largest consumer reduces the room to cushion shocks, which matters for global prices.",
+      "fin": "Lower strategic stocks can increase price sensitivity to supply news.",
+      "eng": "Reserve levels are a reminder to size local storage and import resilience.",
+      "policy": "Strategic stocks work only if refilled; the refill schedule is as important as the release."
+     }
+    },
+    {
+     "title": "Tech giants urge move to post-quantum encryption after NSA warning",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "Amazon, Apple, Google, Microsoft and OpenAI issued a joint call for a shift to post-quantum encryption following a US National Security Agency warning. Al Jazeera separately reported that Bitcoin fell nearly 14 per cent amid concerns that the industry may need stronger encryption standards.",
+      "The articles do not give a migration timeline."
+     ],
+     "tags": [
+      "AI & technology",
+      "Law & regulation",
+      "Markets"
+     ],
+     "lens": {
+      "govt": "Inventory systems that rely on current public-key cryptography and plan a phased migration.",
+      "fin": "Crypto-asset holders face a technical and market risk; the 14 per cent fall shows how fast sentiment moved.",
+      "legal": "Data-protection and security duties may be read to require stronger cryptography as standards shift.",
+      "eng": "Start cryptographic inventories and test hybrid schemes, since migration takes years.",
+      "data": "Long-lived sensitive datasets are the first exposure; classify them by retention period."
+     }
+    },
+    {
+     "title": "KDnuggets explains conformal prediction as a way for models to report their own uncertainty",
+     "source": "KDnuggets, 2 Dec",
+     "summary": [
+      "A tutorial introduces conformal prediction, a distribution-free method that lets almost any model attach a measure of uncertainty to its forecasts.",
+      "The piece is instructional, not a news event, and the summary reviewed gives no benchmarks."
+     ],
+     "tags": [
+      "AI & technology",
+      "Data & statistics"
+     ],
+     "lens": {
+      "data": "Conformal intervals offer coverage guarantees without distributional assumptions; test them on a held-out set before use.",
+      "econ": "Forecast ranges with stated coverage are more useful than point estimates for policy work."
+     }
+    },
+    {
+     "title": "US economy loses about 6,000 jobs in November, against expectations of growth",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "US employment fell by about 6,000 jobs in November, contrary to forecasts of an increase, according to Al Jazeera's report.",
+      "The summary reviewed gives no unemployment rate or revisions."
+     ],
+     "tags": [
+      "Economy & finance",
+      "Markets",
+      "Demography & work"
+     ],
+     "lens": {
+      "fin": "A negative payrolls surprise moves rate expectations; check the revisions and unemployment rate before drawing a trend.",
+      "econ": "One month of small decline is weak evidence of a turn, but it reverses the expected direction.",
+      "data": "Payroll prints are revised; wait for the revisions before treating the sign as settled."
+     }
+    },
+    {"title":"Prime minister pledges full support to Balochistan; Saudi Arabia and Kuwait condemn the camp attack","kind":"News","source":"Express Tribune, 5 Dec","url":"https://tribune.com.pk/story/2644052/pm-shehbaz-assures-bugti-of-centres-full-support-after-attack-on-reko-diq-camp","summary":["Prime Minister Shehbaz Sharif assured Chief Minister Sarfraz Bugti of the centre's full support after the Reko Diq attack. Saudi Arabia and Kuwait condemned the attack on the workers' camp and rejected violence against civilians."],"tags":["Pakistan","Governance & institutions","Geopolitics"],"lens":{"govt":"Federal backing for the provincial government is the first signal; the second is resources for security.","policy":"Gulf condemnation matters for the investment and labour-export relationships."}},
+    {"title":"Editorial: a leaked phone call and the Kremlin's claim on the Ukraine war","kind":"Editorial","source":"Express Tribune editorial, 5 Dec","url":"https://tribune.com.pk/story/2643956/a-leaked-phone-call","summary":["The editorial reports the Kremlin's claim that European leaders are conspiring to prolong the Ukraine war until 2029. It is a claim by one party in a leaked-call story and the page gives no independent confirmation."],"tags":["Geopolitics"],"lens":{"govt":"Treat leaked-call claims as contested until verified by more than one party.","policy":"Information warfare is part of the war; sourcing discipline matters."}},
+    {"title":"Farrukh Khan Pitafi: of terror and glass houses","kind":"Opinion","source":"Express Tribune op-ed, 5 Dec","url":"https://tribune.com.pk/story/2643960/of-terror-and-glass-houses","summary":["The column discusses the arrest of Mohammad Sharifullah by Pakistani authorities and his handover to the United States. The page shows only a short teaser, so the full argument is in the article."],"tags":["Pakistan","Geopolitics","Law & regulation"],"lens":{"govt":"Counter-terrorism cooperation with Washington is a live channel even amid wider strains.","legal":"Handover of a suspect to another state raises questions of process and extradition law."}}
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "label": "Friday 4 December 2026",
+   "items": [
+    {
+     "title": "Iran says more tankers have struck sea mines in Hormuz despite US protection",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "Iran's Revolutionary Guards say another oil tanker is burning in the Strait of Hormuz after hitting a sea mine while trying to leave covertly. The claim, reported in Al Jazeera's live coverage of the war, is that mines are still a danger even for ships under American protection.",
+      "Why it matters: the Economist's reading of the Gulf (this week's edition) turns on how long the strait stays effectively closed; each incident lengthens the stand-off and keeps freight, insurance and fuel costs high for importers such as Pakistan."
+     ],
+     "tags": [
+      "Geopolitics",
+      "Energy & climate",
+      "Pakistan"
+     ],
+     "lens": {
+      "govt": "Shipping and fuel security: Pakistan imports most of its oil through the Gulf.",
+      "fin": "Expect a higher oil risk premium plus freight and insurance costs; watch Brent and the import bill.",
+      "legal": "War-risk insurance clauses and charter-party disputes are the immediate legal exposure.",
+      "econ": "A supply risk to inflation and the current account.",
+      "eng": "Mine clearance, tanker routing and logistics resilience.",
+      "data": "Tanker transit counts and war-risk premiums are the indicators to follow.",
+      "policy": "Strategic reserves and diversified suppliers."
+     }
+    },
+    {
+     "title": "Canada's bill to fast-track major projects clears the House of Commons",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "A contested Canadian bill designed to speed approval of large projects has passed the House of Commons. The report gives no vote count or project list, so the details of what it covers and how it will be challenged remain to be confirmed.",
+      "Compare with the permitting-reform debate in the United States covered in this week's edition."
+     ],
+     "tags": [
+      "Governance & institutions",
+      "Law & regulation",
+      "Infrastructure"
+     ],
+     "lens": {
+      "govt": "A model of centralised approvals for national projects.",
+      "fin": "Permitting risk eases for resource and infrastructure pipelines, though litigation risk remains.",
+      "legal": "Federal override of review processes invites constitutional and Indigenous-consultation challenges.",
+      "econ": "Faster approval lifts investment but raises distributional questions.",
+      "eng": "Shorter approval timelines for major projects.",
+      "data": "Compare approval times before and after the law.",
+      "policy": "A template for fast-track with safeguards; check the litigation risk."
+     }
+    },
+    {
+     "title": "Trump issues 63 pardons and commutations",
+     "source": "Al Jazeera, 4 Dec",
+     "summary": [
+      "The White House says the president has granted 63 pardons and commutations. The report names no individual cases on the page summarised here."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Shows how far executive clemency can be used politically.",
+      "legal": "Tests the scope and limits of the pardon power.",
+      "data": "Clemency counts can be categorised and compared over time.",
+      "policy": "Raises the question of checks on executive discretion."
+     }
+    },
+    {
+     "title": "Pakistan's inflation edges up to 9.7% in November",
+     "source": "Pakistan Bureau of Statistics, 1 Dec",
+     "summary": [
+      "Consumer prices rose 9.7% year on year in November, against 9.6% in October and 6.1% a year earlier. Month-on-month inflation slowed to 0.5% from 1.1%.",
+      "Rural inflation rose to 10.4% while urban inflation eased to 9.3%. Average inflation for July to November is about 10%, roughly double the 5.1% of the same period last year."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Data & statistics"
+     ],
+     "lens": {
+      "govt": "Rural prices are rising faster than urban ones, which sharpens the political case for targeted relief outside the cities.",
+      "fin": "Near-10% inflation with a slowing monthly rate keeps the rate-path debate open; watch the next State Bank meeting.",
+      "econ": "The year-on-year rise reflects base effects and energy and food pressure; the monthly slowdown is the more useful signal.",
+      "data": "Compare urban and rural CPI baskets before drawing a single national conclusion; the gap is now about one percentage point.",
+      "policy": "Support should reach rural households, where inflation is highest."
+     }
+    },
+    {
+     "title": "Houthi missiles reach Riyadh for a second day; Pakistan defends its Saudi deployment",
+     "source": "Al Jazeera, 4 Dec; Pakistan Today and Express Tribune, 3–4 Dec",
+     "summary": [
+      "Saudi air defences intercepted a Houthi missile aimed at Riyadh for the second consecutive day. Pakistan's Foreign Office condemned an attempted missile attack on an office tower in the Saudi capital.",
+      "Defence Minister Khawaja Asif defended the recent deployment of Pakistani troops to Saudi Arabia and said it would not harm relations with Iran, because Tehran is not a party to the Yemen conflict. Pakistan has also asked the UN for a united response to the Houthi attacks."
+     ],
+     "tags": [
+      "Pakistan",
+      "Geopolitics",
+      "South Asia & the region"
+     ],
+     "lens": {
+      "govt": "Pakistan is now a security actor in the Gulf; the balance with Tehran is explicit policy and needs consistent messaging.",
+      "fin": "Gulf security risk feeds into oil, shipping insurance and the remittance outlook.",
+      "legal": "The deployment raises questions of legal authority, the status of forces, and obligations under existing defence arrangements.",
+      "econ": "Gulf stability underpins remittances and energy imports, so escalation is a macro risk for Pakistan.",
+      "policy": "Diplomacy toward Iran and Saudi Arabia must stay in step with the military commitment."
+     }
+    },
+    {
+     "title": "Prime minister to attend the 18th ECO summit in Tehran",
+     "source": "Pakistan Today and Express Tribune, 4 Dec; Al Jazeera, 3 Dec",
+     "summary": [
+      "Prime Minister Shehbaz Sharif is travelling to Tehran for the 18th summit of the Economic Cooperation Organization, with a focus on regional trade and connectivity.",
+      "Al Jazeera asks separately whether Iran can use the grouping to ease the US economic blockade."
+     ],
+     "tags": [
+      "Pakistan",
+      "Geopolitics",
+      "Economy & finance",
+      "South Asia & the region"
+     ],
+     "lens": {
+      "govt": "A visit to Tehran in the middle of a Gulf escalation is a delicate signal; the communiqué wording will matter.",
+      "fin": "Watch for payment-channel and barter announcements; they carry sanctions exposure.",
+      "legal": "Any trade or payment arrangement with Iran must be tested against US secondary-sanctions risk.",
+      "econ": "Intra-ECO trade is small; the economic gain depends on transit and energy links, not headline targets.",
+      "policy": "Connectivity projects need security guarantees, which regional instability currently undermines."
+     }
+    },
+    {
+     "title": "Shehbaz courts Russian regions; Dawn calls for better ties",
+     "source": "Pakistan Today, 3–4 Dec; Dawn editorial, 4 Dec",
+     "summary": [
+      "The prime minister met Tatarstan's leader and the governors of St Petersburg and Leningrad to discuss joint ventures, agriculture, maritime freight, education and cultural exchange. He also pushed Russian energy imports, direct flights and rail links.",
+      "A Dawn editorial argues that Pakistan and Russia need not be prisoners of history and should improve ties across spheres."
+     ],
+     "tags": [
+      "Pakistan",
+      "Geopolitics",
+      "Energy & climate",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Expect MoUs to be announced faster than they are implemented; track which ones carry funding and dates.",
+      "fin": "Russian energy purchases carry payment and sanctions risk that banks will price.",
+      "legal": "Energy imports from Russia require careful sanctions and shipping-compliance review.",
+      "econ": "Cheaper energy would help the external account, but the trade base with Russia is small.",
+      "eng": "Rail and freight links need gauge, port and customs coordination before volumes can move.",
+      "policy": "Prioritise a few deliverable projects over a long MoU list."
+     }
+    },
+    {
+     "title": "UBL opens internal inquiry after US action against its UAE branches",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "United Bank Limited says it has started an internal investigation after the United States took action against its UAE branches over Iran-linked allegations. The Dawn listing gives no further detail on the US measure."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation",
+      "Markets",
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "A Pakistani bank facing a US dollar-clearing measure is a sovereign reputation issue as well as a corporate one.",
+      "fin": "Correspondent-banking and dollar-access risk can move bank valuations and funding costs quickly.",
+      "legal": "The key questions are the legal basis of the US action, notice and comment procedure, and UBL's disclosure duties.",
+      "policy": "State Bank guidance on sanctions compliance for banks with Gulf operations may follow."
+     }
+    },
+    {
+     "title": "PSX plunges by more than 3,000 points intraday",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "The KSE-100 extended Wednesday's fall as global oil prices rose for a third day. Express Tribune also reported a 487-point fall in volatile trading on Thursday."
+     ],
+     "tags": [
+      "Pakistan",
+      "Markets",
+      "Energy & climate"
+     ],
+     "lens": {
+      "fin": "Oil-driven risk-off selling hits banks and energy names first; liquidity and breadth matter more than the index level.",
+      "econ": "Equity weakness here is tracking imported-energy and external-account worries.",
+      "data": "Intraday and closing figures differ; use closing data for any comparison."
+     }
+    },
+    {
+     "title": "Cotton arrivals rise 5.85%, but scarce high-grade fibre lifts prices",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Arrivals at ginning factories countrywide are up 5.85% on last year, yet a shortage of high-grade fibre has pushed prices higher."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Data & statistics"
+     ],
+     "lens": {
+      "govt": "The textile sector's input costs affect exports; quality, not volume, is the constraint.",
+      "fin": "Margins for spinners depend on the quality premium, not on arrivals.",
+      "econ": "Higher volume with higher prices points to a quality mismatch and supply-chain frictions.",
+      "data": "Arrivals data say nothing about grade; look for quality-split series.",
+      "policy": "Seed quality and ginning standards are the long-run levers."
+     }
+    },
+    {
+     "title": "Khyber Pakhtunkhwa millers ask for a doubled wheat quota",
+     "source": "Dawn, 4 Dec; Express Tribune, 4 Dec",
+     "summary": [
+      "Millers say the province needs 10,000 to 12,000 tonnes of wheat a day but receives an official allocation of 3,000 tonnes. Express Tribune separately reports the province holds wheat stocks for 174 days, so the two accounts need reconciling."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Conflicting stock and allocation figures point to a coordination problem between provincial and federal food agencies.",
+      "econ": "Flour supply shocks feed straight into food inflation, which is already above 9%.",
+      "data": "The reported stock days and daily allocation cannot both guide policy; ask for the underlying stock series.",
+      "policy": "Release rules and allocation formulas should be published to avoid recurring crises."
+     }
+    },
+    {
+     "title": "Editorial: Pakistan climbs the human development ladder but leaves millions behind",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Dawn argues that the country's rise in human development still leaves millions behind, and calls for more spending on public education and health, wider social protection, and the removal of barriers to women's economic participation."
+     ],
+     "tags": [
+      "Pakistan",
+      "Demography & work",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "A reminder that headline index gains do not substitute for service delivery in lagging districts.",
+      "econ": "Human-capital investment and female participation are the standing sources of long-run growth.",
+      "data": "Index rankings hide distribution; check district-level indicators.",
+      "policy": "Direct new spending to the districts and groups the index leaves behind."
+     }
+    },
+    {
+     "title": "Columns: Punjab's working masses under strain; teachers' pensions cut",
+     "source": "Dawn opinion, 4 Dec",
+     "summary": [
+      "One column describes economic strain on Punjab's working population and the fraying of its older social compact. Another notes that provinces have begun cutting teachers' pensions and other benefits, and asks whether excellence can be demanded without investment."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions",
+      "Demography & work"
+     ],
+     "lens": {
+      "govt": "Pension reform in the provinces is under way; the political cost falls on public-sector employees.",
+      "econ": "Fiscal consolidation at provincial level shifts costs from budgets to households.",
+      "policy": "Pair benefit reform with measurable improvements in school quality, or the trade-off will not hold."
+     }
+    },
+    {
+     "title": "Lahore High Court: courts must facilitate intra-family corporate disputes",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Justice Jawad Hassan observed that courts must act as facilitators when brothers fall out inside a family company, while disposing of a petition involving Mallard Pharmaceutical (Pvt) Ltd."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "Signals a preference for settlement-oriented handling of closely held company disputes; useful for shareholder-agreement drafting.",
+      "fin": "Family-firm governance risk is a legitimate input for credit and valuation work.",
+      "policy": "Succession and dispute-resolution clauses should be standard in family-business governance codes."
+     }
+    },
+    {
+     "title": "Peshawar High Court grants bail to a man held 13 years without conviction",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "The court ruled that uncertainty over which forum should try the case cannot justify indefinite detention."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "A reminder of the backlog and jurisdictional confusion in special trial forums.",
+      "legal": "Useful authority on prolonged pre-trial detention and the right to a timely trial.",
+      "policy": "Clear forum rules and time limits would prevent similar cases."
+     }
+    },
+    {
+     "title": "Election Commission fixes 7 February for Punjab local polls",
+     "source": "Express Tribune, 3–4 Dec",
+     "summary": [
+      "The Election Commission has set 7 February for Punjab's local government elections. The Lahore High Court has also upheld the delimitation of union councils."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions",
+      "Law & regulation"
+     ],
+     "lens": {
+      "govt": "A fixed date and cleared delimitation move local government from litigation to preparation.",
+      "legal": "With delimitation upheld, remaining challenges are likely to be election-day and nomination disputes.",
+      "policy": "Local bodies' fiscal powers, not just elections, decide whether they deliver services."
+     }
+    },
+    {
+     "title": "Afghan instability is delaying regional energy projects, says Pakistan's envoy",
+     "source": "Dawn, 4 Dec",
+     "summary": [
+      "Ambassador Rizwan Saeed said instability in Afghanistan is slowing regional energy projects and described Islamabad as a key player in regional connectivity."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "South Asia & the region",
+      "Infrastructure"
+     ],
+     "lens": {
+      "govt": "Regional energy corridors depend on Kabul's security; Pakistan's diplomacy must address both.",
+      "fin": "Cross-border pipeline and power projects carry elevated political and security risk.",
+      "eng": "Any Afghan transit project needs security, maintenance and payment arrangements agreed in advance.",
+      "policy": "Phase projects so that early segments deliver value without waiting for the whole corridor."
+     }
+    },
+    {
+     "title": "FBR turns to AI to target wealthy taxpayers",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "The Federal Board of Revenue is using artificial intelligence to target wealthy taxpayers. It also assured the planning ministry that its investment would lift the tax-to-GDP ratio to 13.5% by 2029."
+     ],
+     "tags": [
+      "Pakistan",
+      "AI & technology",
+      "Governance & institutions",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "A concrete performance promise (13.5% by 2029) that can be tracked.",
+      "fin": "Greater scrutiny of high-net-worth taxpayers affects wealth-management and real-estate flows.",
+      "legal": "AI-based selection needs safeguards on data use, explainability and taxpayer rights.",
+      "econ": "Revenue gains depend on widening the base, not just on closer scrutiny of known taxpayers.",
+      "data": "Targeting models need audited false-positive rates; ask for them.",
+      "policy": "Publish how audit selection works to protect trust."
+     }
+    },
+    {
+     "title": "Industry opposes a proposed Rs3-per-unit electricity tariff rise",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "Industry groups are criticising a proposed increase of Rs3 per unit in electricity tariffs. The report is linked to the regulator's tariff process."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Tariff politics will collide with industrial competitiveness goals.",
+      "fin": "Higher power costs squeeze margins in energy-intensive sectors.",
+      "econ": "Industrial electricity prices are a direct driver of export competitiveness.",
+      "eng": "Captive generation and solar will look more attractive to large consumers.",
+      "policy": "Tariff relief should be targeted and time-bound rather than blanket."
+     }
+    },
+    {
+     "title": "State Bank finds 2,000 betting platforms",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "The State Bank of Pakistan has identified 2,000 betting platforms, according to the report. The page gives no further detail."
+     ],
+     "tags": [
+      "Pakistan",
+      "Law & regulation",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Illegal betting is a payments-compliance and revenue-leakage issue.",
+      "fin": "Banks and wallets face increased scrutiny of flows linked to such platforms.",
+      "legal": "Enforcement will rely on payment-system rules and anti-money-laundering law.",
+      "data": "The count of platforms is a detection measure, not a volume measure."
+     }
+    },
+    {
+     "title": "Green channel opens at Khunjerab Pass for 58 agricultural products",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "A dedicated clearance route for 58 agricultural products has opened at Khunjerab Pass, aimed at speeding exports and reducing delays."
+     ],
+     "tags": [
+      "Pakistan",
+      "Infrastructure",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Border facilitation is within the state's direct control and delivers quick wins for exporters.",
+      "econ": "Lower clearance times cut trade costs for perishables.",
+      "eng": "Cold-chain and inspection capacity at the border will decide the real gain.",
+      "data": "Measure clearance times before and after to test the reform.",
+      "policy": "Extend the model to other crossings if times improve."
+     }
+    },
+    {
+     "title": "US-backed force to deploy 500 personnel in Gaza within 60 days",
+     "source": "Pakistan Today, 4 Dec",
+     "summary": [
+      "A US-backed peacekeeping force plans to deploy 500 personnel in Gaza within 60 days, according to the headline report."
+     ],
+     "tags": [
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "Contributor-country decisions, including Pakistan's, will be watched.",
+      "legal": "The force's mandate, rules of engagement and legal basis are the open questions.",
+      "policy": "Scale and mandate will determine whether it can protect civilians."
+     }
+    },
+    {
+     "title": "FIA arrests a local agent linked to the Libya boat tragedy; 35 Pakistanis dead",
+     "source": "Express Tribune, 4 Dec",
+     "summary": [
+      "The Federal Investigation Agency in Khyber Pakhtunkhwa arrested a local agent connected to the Libya boat tragedy and confirmed that 35 Pakistanis died."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions",
+      "Law & regulation",
+      "Demography & work"
+     ],
+     "lens": {
+      "govt": "Human-smuggling networks remain active; this needs sustained enforcement and overseas-employment alternatives.",
+      "legal": "Prosecution under anti-smuggling law will test evidence chains across borders.",
+      "policy": "Legal migration channels and skills pathways reduce demand for agents."
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "label": "Thursday 3 December 2026",
+   "items": [
+    {
+     "title": "Pakistan's trade gap widens 22% in July–November",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "Dawn reports that the trade deficit swelled by 22% over the first five months of the fiscal year, with the November deficit alone up 44.56% to $4.17bn from $2.88bn a year earlier.",
+      "For analysts: a deficit this size against a year earlier, in a month of higher oil import costs, is the main number to watch for reserves and for the next IMF review."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Data & statistics",
+      "Markets"
+     ],
+     "lens": {
+      "govt": "External-account pressure: import management and an export push are both on the table.",
+      "fin": "Rupee and reserve pressure; watch import compression and the next IMF review.",
+      "legal": "Tariff, import-restriction and SRO changes may follow.",
+      "econ": "A wider gap signals demand recovery and energy import costs; sustainability depends on remittances.",
+      "eng": "Check the import mix: fuel versus capital goods that add capacity.",
+      "data": "Use month-by-month series and check base effects; compare dollar and rupee terms.",
+      "policy": "Export competitiveness and energy substitution are the levers."
+     }
+    },
+    {
+     "title": "Petrol price raised Rs2 a litre; diesel unchanged",
+     "source": "Dawn, 2–3 Dec",
+     "summary": [
+      "The government raised petrol to Rs312 a litre and kept high-speed diesel at Rs340. Separately, oil sales fell 10% in November to 1.4m tonnes, with petrol sales up 6% on a year earlier but down 5% from October at 644,000 tonnes."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Fuel-price notification mechanics are politically sensitive.",
+      "fin": "Small move but upward; transport-cost pass-through to inflation.",
+      "legal": "Petroleum levy and pricing-authority rules govern the formula.",
+      "econ": "Pass-through to CPI runs via transport and food.",
+      "eng": "Fuel mix and logistics cost.",
+      "data": "Map the formula: international price, exchange rate and levy.",
+      "policy": "Levy design and targeted relief."
+     }
+    },
+    {
+     "title": "Nepra rejects Power Division's Rs88bn advance fuel-cost adjustment plan",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "The power regulator turned down the Power Division's plan for advance fuel cost adjustments, saying it lacked trigger points. Industrialists called the proposed three-month recovery period unacceptable.",
+      "For lawyers and regulators: a clear case of a regulator enforcing a rules-based test on a government proposal."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Law & regulation",
+      "Infrastructure"
+     ],
+     "lens": {
+      "govt": "A regulator–ministry contest over who sets tariffs; circular-debt pressure persists.",
+      "fin": "Power-sector receivables and IPP cash flows are affected.",
+      "legal": "Tests Nepra's tariff authority versus the Power Division; appeal routes matter.",
+      "econ": "Circular debt, consumer burden and fiscal cost are linked.",
+      "eng": "Fuel-cost adjustment mechanism and generation mix.",
+      "data": "Track the adjustment by month alongside generation by fuel.",
+      "policy": "Tariff reform and regulator autonomy."
+     }
+    },
+    {
+     "title": "PSX closes lower on profit-taking",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "The Pakistan Stock Exchange fell as investors took profits, although trading volume rose despite cautious sentiment."
+     ],
+     "tags": [
+      "Pakistan",
+      "Markets",
+      "Economy & finance"
+     ],
+     "lens": {
+      "fin": "Profit-taking after a run; watch index levels and volumes.",
+      "econ": "Equity wealth and sentiment channel.",
+      "data": "Volumes and breadth are more informative than the index level."
+     }
+    },
+    {
+     "title": "PTA publishes a five-year plan to modernise telecom regulation and spectrum",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "The telecom regulator's report puts teledensity at 83.5% and broadband penetration at 65.1% of the population for 2025–26, and sets out a plan to modernise licensing and spectrum frameworks."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions",
+      "Infrastructure",
+      "Data & statistics"
+     ],
+     "lens": {
+      "govt": "Digital infrastructure and spectrum policy for the next five years.",
+      "fin": "Telecom operators' capex and spectrum auctions.",
+      "legal": "Regulatory modernisation and licensing law.",
+      "econ": "Connectivity affects productivity.",
+      "eng": "Spectrum, network rollout and 5G.",
+      "data": "Subscriber and coverage data are the benchmarks.",
+      "policy": "Telecom policy and digital inclusion."
+     }
+    },
+    {
+     "title": "JUI-F rallies across Sindh and threatens nationwide blockades from 7 December",
+     "source": "Dawn, 3 Dec",
+     "summary": [
+      "The party held protest rallies in Karachi, Sukkur, Jacobabad and other districts and said blockades would begin on the 7th. The Awami National Party separately said the country is passing through an extremely serious and dangerous phase and urged dialogue; a Frontier Corps soldier was killed and four injured in an attack on a checkpost in Bagh, Azad Kashmir."
+     ],
+     "tags": [
+      "Pakistan",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "Law-and-order and political management ahead of 7 December.",
+      "fin": "Political risk premium; blockades disrupt trade.",
+      "legal": "Right to protest and court orders on blockades.",
+      "econ": "Blockades cost output; uncertainty weighs on investment.",
+      "policy": "Political settlement risk to reform."
+     }
+    },
+    {
+     "title": "Huang at the Senate: questions over AI chips reaching China",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "Nvidia's chief executive testified before the Senate Banking Committee on suspected diversion of advanced AI chips to China. Lawmakers later said that Nvidia's general counsel, after a nine-hour interview, gave an account that contradicted his testimony.",
+      "See this week's Economist digests on Mr Huang's return for the background."
+     ],
+     "tags": [
+      "AI & technology",
+      "Law & regulation",
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "Export-control diplomacy affecting technology access.",
+      "fin": "Nvidia, chip exports and China revenue are the exposures.",
+      "legal": "Export-control compliance and diversion liability.",
+      "econ": "Technology trade controls shape compute costs.",
+      "eng": "AI-chip supply availability.",
+      "data": "Chip shipment tracking is the evidence base.",
+      "policy": "AI hardware controls on the agenda."
+     }
+    },
+    {
+     "title": "Bitcoin falls sharply on encryption warnings; tech firms urge post-quantum shift",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "Bitcoin fell nearly 14%, according to Al Jazeera's summary, after concern that the industry may need stronger encryption standards. In a related item, large technology companies urged a move to post-quantum encryption following a US government warning. The sources summarised give no further detail on who issued the warning."
+     ],
+     "tags": [
+      "Markets",
+      "AI & technology",
+      "Law & regulation"
+     ],
+     "lens": {
+      "fin": "Crypto stress amplified by quantum-risk narrative.",
+      "legal": "Post-quantum standards and crypto regulation.",
+      "eng": "Post-quantum cryptography migration planning.",
+      "data": "Volatility and flows are the series to follow."
+     }
+    },
+    {
+     "title": "US Strategic Petroleum Reserve at its lowest in more than four decades",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "The reserve has fallen to its lowest level in over 40 years, according to the report; the volume was not given in the page summarised. It underlines how much of the cushion has been spent during the Hormuz disruption."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Geopolitics",
+      "Economy & finance"
+     ],
+     "lens": {
+      "govt": "Energy-security buffer is thin.",
+      "fin": "Refill demand could support oil prices.",
+      "econ": "The shock buffer is thin.",
+      "eng": "Storage capacity and drawdown limits.",
+      "data": "Weekly stock data is the indicator.",
+      "policy": "Reserve policy and refill rules."
+     }
+    },
+    {
+     "title": "Bernie Sanders calls AI a national emergency",
+     "source": "Al Jazeera, 2 Dec",
+     "summary": [
+      "The senator is urging guardrails on AI, citing risks to humanity, jobs and critical infrastructure. It is another sign of the bipartisan scepticism toward AI that the Economist describes in Congress."
+     ],
+     "tags": [
+      "AI & technology",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "AI and labour politics reach the national agenda.",
+      "fin": "Regulatory risk to AI firms.",
+      "legal": "Prospective AI legislation and moratorium proposals.",
+      "econ": "The labour-displacement debate gains political weight.",
+      "eng": "Pressure for AI safety standards.",
+      "data": "Measuring AI's labour effect is the open empirical question.",
+      "policy": "The AI governance agenda."
+     }
+    },
+    {
+     "title": "Punjab announces Rs200bn industrial drive with loans at 5% mark-up",
+     "source": "Pakistan Today, 3 Dec; Express Tribune, 4 Dec",
+     "summary": [
+      "Chief Minister Maryam Nawaz unveiled an industrial initiative of Rs200 billion offering loans at a 5% mark-up. Separately, Punjab has eased payment terms for industrial plots."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "govt": "A large provincial credit scheme needs clear eligibility rules and a repayment-risk plan.",
+      "fin": "Concessional lending at 5% sits well below market rates; the subsidy and who bears default risk matter.",
+      "econ": "Subsidised credit can support investment but may crowd out market lending and strain provincial finances.",
+      "policy": "Define targeting, sunset and evaluation up front."
+     }
+    },
+    {
+     "title": "Oil rises for a third day; November oil sales dip 10%",
+     "source": "Express Tribune and Dawn, 3 Dec",
+     "summary": [
+      "February Brent futures edged up to about $95 a barrel as Gulf shipping attacks raised supply concerns. In Pakistan, oil sales fell 10% in November to 1.4 million tonnes, with petrol sales up 6% year on year but 5% lower than October."
+     ],
+     "tags": [
+      "Pakistan",
+      "Energy & climate",
+      "Markets"
+     ],
+     "lens": {
+      "govt": "Higher import bills and softer fuel volumes both bear on the budget and the external account.",
+      "fin": "Oil near $95 sustains inflation and currency pressure for importers.",
+      "econ": "Falling volumes with rising prices suggest demand compression.",
+      "data": "Compare year-on-year and month-on-month volume series; they point in different directions for petrol."
+     }
+    },
+    {
+     "title": "Supreme Court appears divided on AR-15 bans",
+     "source": "SCOTUSblog, 2 Dec",
+     "summary": [
+      "SCOTUSblog's argument analysis reports the justices appeared split over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment. A case preview also covers a dispute over parents' right to challenge gender-transition policies for children in shelters."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Governance & institutions"
+     ],
+     "lens": {
+      "legal": "The tests applied to firearm bans will shape arms-regulation litigation well beyond this case.",
+      "policy": "A split bench points to a narrow ruling; states should expect continued uncertainty."
+     }
+    },
+    {
+     "title": "Trump signs permitting bill to speed development",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "President Trump signed a permitting bill designed to speed development, despite environmental concerns."
+     ],
+     "tags": [
+      "Law & regulation",
+      "Infrastructure",
+      "Energy & climate"
+     ],
+     "lens": {
+      "govt": "Another example of national fast-tracking, alongside Canada's bill this week.",
+      "fin": "Faster permits lower development risk for energy and infrastructure projects.",
+      "legal": "Expect litigation over environmental review limits and judicial-review windows.",
+      "eng": "Shorter approval times change project scheduling and interconnection planning.",
+      "policy": "Compare outcomes with Canada's bill for lessons on safeguards."
+     }
+    },
+    {
+     "title": "Nvidia's top lawyer contradicted Huang, lawmakers say",
+     "source": "Al Jazeera, 3 Dec",
+     "summary": [
+      "Lawmakers say Nvidia's general counsel, Tim Teter, gave a nine-hour interview whose account differed from Jensen Huang's testimony on chips and China."
+     ],
+     "tags": [
+      "AI & technology",
+      "Law & regulation",
+      "Geopolitics"
+     ],
+     "lens": {
+      "govt": "Congressional scrutiny of export-control compliance is intensifying.",
+      "fin": "Headline and legal risk for Nvidia and its distributors rises.",
+      "legal": "Inconsistent testimony raises exposure to obstruction and misstatement claims.",
+      "data": "Discrepancies between witnesses are a reminder to separate claims from documents."
+     }
+    },
+    {
+     "title": "OpenAI models beat UK watchdog's toughest cybersecurity test",
+     "source": "Al Jazeera, 2 Dec",
+     "summary": [
+      "The UK AI Security Institute says two OpenAI models can defeat best-practice cybersecurity measures."
+     ],
+     "tags": [
+      "AI & technology",
+      "Law & regulation"
+     ],
+     "lens": {
+      "govt": "Offensive-cyber capability of frontier models is now an official finding, not speculation.",
+      "fin": "Cyber-resilience budgets and insurance pricing will react.",
+      "legal": "Duty-of-care expectations for AI deployers and security vendors may tighten.",
+      "eng": "Assume capable automated attackers when designing defences.",
+      "policy": "Evaluation regimes for frontier models are becoming a standing policy tool."
+     }
+    },
+    {
+     "title": "Parents in eight US states sue Google over AI in schools",
+     "source": "Pakistan Today, 3 Dec",
+     "summary": [
+      "Parents in eight US states have filed lawsuits against Google over its use of artificial intelligence in schools."
+     ],
+     "tags": [
+      "AI & technology",
+      "Law & regulation"
+     ],
+     "lens": {
+      "legal": "A multi-state product-liability and privacy test for education technology.",
+      "policy": "Procurement rules for AI in schools need data-protection and consent standards."
+     }
+    },
+    {
+     "title": "Warren Buffett dies at 96",
+     "source": "Dawn and Al Jazeera, 2 Dec",
+     "summary": [
+      "The investor died aged 96. Al Jazeera reports that his fortune of about $160 billion is to be distributed by his three children to family foundations by 2034."
+     ],
+     "tags": [
+      "Markets",
+      "Economy & finance"
+     ],
+     "lens": {
+      "fin": "Succession at Berkshire Hathaway and the wind-down of his holdings are the next market questions.",
+      "econ": "One of the largest planned philanthropic transfers on record."
+     }
+    },
+    {
+     "title": "IFC and PMIC sign $70m microfinance deal",
+     "source": "Dawn, 2 Dec",
+     "summary": [
+      "Under the agreement the IFC will share credit risk with PMIC on an eligible portfolio of rupee-denominated loans to microfinance providers."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance"
+     ],
+     "lens": {
+      "fin": "Risk-sharing in local currency lowers the cost of lending to the microfinance sector.",
+      "econ": "Rupee lending avoids currency mismatch for small borrowers.",
+      "policy": "A model for crowding in private capital to financial inclusion."
+     }
+    },
+    {
+     "title": "EPZA expects $500m; Pakistan and Uzbekistan target $2bn trade by 2030",
+     "source": "Express Tribune, 1–3 Dec",
+     "summary": [
+      "The Export Processing Zones Authority is set to receive a fresh $500 million investment. Pakistan and Uzbekistan have set a goal of $2 billion in bilateral trade by 2030."
+     ],
+     "tags": [
+      "Pakistan",
+      "Economy & finance",
+      "Infrastructure"
+     ],
+     "lens": {
+      "govt": "Targets are announced; delivery depends on transit and logistics agreements.",
+      "fin": "Zone investment is a leading indicator for manufacturing exports.",
+      "econ": "A $2bn target by 2030 is a modest base; check the current trade level.",
+      "policy": "Tie the target to concrete transit and customs reforms."
+     }
+    },
+    {
+     "title": "Energy infrastructure this week: solar assets, grid stability, a 2.5GW plant, EU grid rules",
+     "source": "Power Technology, early Dec",
+     "summary": [
+      "TotalEnergies is to acquire Enerparc solar assets in Germany. The UK system operator NESO announced new battery and stability deals aimed at an $11 billion saving. Williams plans a 2.5GW power plant in Texas, and the EU has struck a deal on new TEN-E energy infrastructure rules. The page does not date each item."
+     ],
+     "tags": [
+      "Energy & climate",
+      "Infrastructure",
+      "AI & technology"
+     ],
+     "lens": {
+      "fin": "Storage and stability contracts are becoming a distinct investable layer of the grid.",
+      "eng": "Grid stability services, not generation alone, are where system operators are now spending.",
+      "policy": "Contracting for stability is a template for markets with variable renewables."
+     }
+    },
+    {
+     "title": "For analysts: can your model admit when it is unsure?",
+     "source": "KDnuggets, 2 Dec",
+     "summary": [
+      "A practical guide to conformal prediction, a method for attaching calibrated uncertainty to model outputs."
+     ],
+     "tags": [
+      "Data & statistics",
+      "AI & technology"
+     ],
+     "lens": {
+      "data": "Conformal prediction gives distribution-free coverage guarantees, useful when you must report a defensible interval.",
+      "econ": "Calibrated intervals are a better basis for forecast communication than point estimates.",
+      "fin": "Interval forecasts help size risk when models are uncertain."
+     }
+    }
+   ]
+  }
+ ]
+}
