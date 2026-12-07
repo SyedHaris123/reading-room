@@ -611,7 +611,6 @@ a.fbmail { display: inline-block; margin-top: 8px; font: 600 .76rem var(--ui); c
     <div>
       <div class="kicker">Private study edition · updated daily</div>
       <h1>The Reading Room</h1>
-      <p>What matters for Punjab and Pakistan, chosen from credible sources and summarised in plain words, each with a link to read in full.</p>
       <div class="stats" id="stats" aria-label="Contents of the room"></div>
     </div>
     <div class="heroglobe" id="heroglobe" aria-hidden="true"></div>
@@ -1772,7 +1771,7 @@ try { window.__SEED = JSON.parse(document.getElementById("seed").textContent); }
     var day = all.daily && all.daily.days && all.daily.days[0], items = (day && day.items) || [];
     var srcs = srcNames(items);
     if (!srcs.length) return;
-    var head = items.filter(function (it) { return it.kind !== 'Opinion' && it.kind !== 'Editorial'; }).slice(0, 3);
+    var head = items.filter(function (it) { return it.kind !== 'Opinion' && it.kind !== 'Editorial'; }).slice(0, 6);
     s.className = 'hl';
     s.appendChild(el('div', { class: 'hlsrc' }, el('span', null, 'Sources'), ' ' + srcs.slice(0, 4).join(' \u00B7 ') + (srcs.length > 4 ? ' \u00B7 and more' : '')));
     if (head.length) { var ul = el('ul', null); head.forEach(function (it) { ul.appendChild(el('li', null, it.title)); }); s.appendChild(el('div', { class: 'hlhd' }, el('span', null, 'Today in brief'), ul)); }
